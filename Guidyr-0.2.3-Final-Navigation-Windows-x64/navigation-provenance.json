@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/Lailloken/Exile-UI",
+  "commit": "535086b120c7f6b8c669903a0660c1a1c341f1e6",
+  "functions": [
+    "Leveltracker_PobSkilltree",
+    "Leveltracker_PobSkilltreeMove"
+  ],
+  "reviewedSourceSha256": "6687a0445089f42307f1cbda894489134414cda2d93f8454cf1624aee241c7d9",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2022 Lailloken",
+  "licenseFile": "licenses/Lailloken-Exile-UI-MIT.txt",
+  "licenseSha256": "2ac84b10b1777dc8bd96074569320e8bb85e08a77d45afb75c72060843a1293e",
+  "concepts": [
+    "initial translation plus current-minus-initial physical cursor delta",
+    "class-origin compensation at an accepted scale"
+  ],
+  "excluded": [
+    "global right/middle interception or suppression",
+    "game input forwarding",
+    "upstream AHK runtime"
+  ],
+  "liveLinkedAdapterEnabled": true,
+  "ownedTestAdapter": "tests/Guidyr.UiChecks/OwnedNavigationSimulator.cs",
+  "approvedPngSha256": "cc7932feee9be35201040d0f7f8304f45f87d33741688df2ff29064877ae5ebc",
+  "icoSha256": "2fb82bcf43c517ff823e0bdc9ff2cfb59f495881397a214ef86d9aabb2b1eab4",
+  "liveLinkedAdapterDefaultEnabled": true,
+  "liveAdapter": "independent project-authored read-only GetAsyncKeyState high-bit L/R/M plus GetCursorPos when needed, 16ms bounded DispatcherTimer",
+  "authorization": "explicit user read-only observation permission plus explicit default-ON request for0.2.1; not GGG approval",
+  "release": "0.2.1",
+  "corrections": [
+    "preserve observed left-press origin when right joins a native left drag",
+    "fixed gaming-viewport HWND; cached retained geometry translation",
+    "no identical marker positions; release only own hidden capture",
+    "ignore visible own interactive windows; stop polling with hidden positional overlay"
+  ]
+}

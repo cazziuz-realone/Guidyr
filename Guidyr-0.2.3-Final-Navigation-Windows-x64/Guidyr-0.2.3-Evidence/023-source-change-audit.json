@@ -1,0 +1,41 @@
+{
+  "modified": [
+    "DEVELOPMENT_STATUS.md",
+    "KNOWN_ISSUES.md",
+    "POLICY_COMPLIANCE.md",
+    "README.md",
+    "TEST_RESULTS.md",
+    "THIRD_PARTY_NOTICES.md",
+    "docs/PORTABLE-README.txt",
+    "publish.ps1",
+    "src/Guidyr.Alignment/MouseNavigationRouter.cs",
+    "src/Guidyr.App/CompanionWindow.xaml",
+    "src/Guidyr.App/Guidyr.App.csproj",
+    "src/Guidyr.App/MainViewModel.Companion.cs",
+    "src/Guidyr.App/MainWindow.Milestones.cs",
+    "src/Guidyr.App/MainWindow.MouseNavigation.cs",
+    "src/Guidyr.App/MainWindow.Navigation.cs",
+    "src/Guidyr.App/MainWindow.NavigationDiagnostics.cs",
+    "src/Guidyr.App/MainWindow.SimpleGuidance.cs",
+    "src/Guidyr.App/MainWindow.xaml",
+    "src/Guidyr.App/MainWindow.xaml.cs",
+    "src/Guidyr.Core/BuildGuideModels.cs",
+    "src/Guidyr.Core/GuideSemantics.cs",
+    "src/Guidyr.Importers/CompanionReferenceCatalog.cs",
+    "src/Guidyr.Overlay/GuideWindow.cs",
+    "tests/Guidyr.Tests/RefinementTests.cs",
+    "tests/Guidyr.UiChecks/CompanionChecks.cs",
+    "tests/Guidyr.UiChecks/MupChecks.cs",
+    "tests/Guidyr.UiChecks/Program.cs"
+  ],
+  "added": [
+    "assets/bundled-builds/gem-names-330.json",
+    "assets/bundled-builds/gem-names-manifest.json",
+    "docs/FINAL-NAVIGATION-0.2.3-QUICKSTART.txt",
+    "scripts/prepare_gem_names.py",
+    "src/Guidyr.Core/GemRequirementPresentation.cs",
+    "tests/Guidyr.Tests/FinalNavigationTests.cs",
+    "tests/Guidyr.UiChecks/FinalNavigationChecks.cs"
+  ],
+  "removed": []
+}

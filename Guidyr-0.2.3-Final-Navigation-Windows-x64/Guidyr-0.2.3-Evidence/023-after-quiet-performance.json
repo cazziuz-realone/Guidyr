@@ -1,0 +1,90 @@
+[
+  {
+    "name": "main-only",
+    "milliseconds": 1188.646,
+    "cpuMilliseconds": 343.75,
+    "workingSetMiB": 289.234375,
+    "privateMiB": 293.421875,
+    "redraws": 0,
+    "windowPositions": 0,
+    "calibrationApplications": 0,
+    "mousePolls": 0
+  },
+  {
+    "name": "stationary-overlay",
+    "milliseconds": 1208.0626,
+    "cpuMilliseconds": 546.875,
+    "workingSetMiB": 317.5703125,
+    "privateMiB": 310.8046875,
+    "redraws": 0,
+    "windowPositions": 0,
+    "calibrationApplications": 0,
+    "mousePolls": 0
+  },
+  {
+    "name": "navigation-idle",
+    "milliseconds": 1195.6772,
+    "cpuMilliseconds": 15.625,
+    "workingSetMiB": 317.6484375,
+    "privateMiB": 310.8046875,
+    "redraws": 0,
+    "windowPositions": 0,
+    "calibrationApplications": 0,
+    "mousePolls": 43
+  },
+  {
+    "name": "left-drag",
+    "milliseconds": 1617.4305,
+    "cpuMilliseconds": 1078.125,
+    "workingSetMiB": 318.515625,
+    "privateMiB": 310.82421875,
+    "redraws": 0,
+    "windowPositions": 0,
+    "calibrationApplications": 59,
+    "mousePolls": 120
+  },
+  {
+    "name": "both-hidden",
+    "milliseconds": 1193.9077,
+    "cpuMilliseconds": 375,
+    "workingSetMiB": 319.921875,
+    "privateMiB": 311.8046875,
+    "redraws": 0,
+    "windowPositions": 0,
+    "calibrationApplications": 0,
+    "mousePolls": 0
+  },
+  {
+    "name": "guide-open",
+    "milliseconds": 1195.0076,
+    "cpuMilliseconds": 1390.625,
+    "workingSetMiB": 339.1015625,
+    "privateMiB": 326.16796875,
+    "redraws": 0,
+    "windowPositions": 0,
+    "calibrationApplications": 0,
+    "mousePolls": 0
+  },
+  {
+    "name": "hide-show-10",
+    "milliseconds": 467.4917,
+    "cpuMilliseconds": 703.125,
+    "workingSetMiB": 340.0546875,
+    "privateMiB": 327.265625,
+    "redraws": 10,
+    "windowPositions": 1,
+    "calibrationApplications": 1,
+    "mousePolls": 7
+  },
+  {
+    "name": "stage-switch-10",
+    "milliseconds": 6291.5329,
+    "cpuMilliseconds": 6437.5,
+    "workingSetMiB": 367.15234375,
+    "privateMiB": 350.359375,
+    "redraws": 21,
+    "windowPositions": 10,
+    "calibrationApplications": 0,
+    "mousePolls": 3
+  }
+]

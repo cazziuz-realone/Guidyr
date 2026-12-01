@@ -1,0 +1,52 @@
+GUIDYR 0.2.1: GAMEPLAY STABILITY AND GUIDE USABILITY
+Guidyr guides. You play.
+
+Run Guidyr.exe from the complete portable folder. Your profiles, notes, targets,
+progress and settings are in Data/UserData. Earlier releases remain separate.
+
+F9: show/hide the independent build guide.
+F10: show/hide the passive overlay. Hide it when closing the game's passive tree.
+F11: set/check scale and accept alignment at the fully zoomed-out tree view.
+F7 or middle-click: point at the class-start center to realign at accepted scale.
+No restart is needed after aligning. No level/point/individual-node tracking needed.
+
+MOUSE NAVIGATION defaults ON, as requested. To switch it off, open Settings in
+Guidyr's main window and untick Mouse navigation. It observes only L/R/M states
+and a needed cursor position while the aligned positional overlay is visible.
+Nothing is polled while that overlay is hidden or disabled. Own visible main/
+guide windows are excluded from navigation gestures. Ordinary left input stays
+native. Hold L+R to move the route with your native tree drag. Independent R-only
+adjustment still requires the separate unlock in More settings. Native tree
+clamping, missed very short presses and unknown game zoom remain limitations.
+Use middle/F7 to recover; zoom synchronization is outside this release.
+
+The floating guide uses a normal Windows title bar and all resize edges/corners.
+It stays visible when the main window is minimized or hidden. Closing its X hides
+it; exiting the main application closes every Guidyr window. Position, size,
+tab, text scale, topmost and placement lock persist. F9 does not recenter it.
+To move or resize, turn Lock placement off under the guide's Settings button.
+
+OVERVIEW: current objectives, source-timed upcoming changes and relevant reminders.
+Additional/personal instructions have a concise origin label. No timing is invented.
+GEMS: compact source groups, active skills and indented supports. Disabled gems
+and requirements are collapsed. Choose a skill setup if no association exists.
+TRANSITIONS: current to a reliably associated next setup, or choose manually.
+Add/Remove/Enable/Disable/Change are calculated differences. Unchanged is collapsed.
+Identical selections show No changes between selected setups. Author instructions
+remain in Notes; additions/removals alone do not establish mandatory replacements.
+NOTES: readable source sections, selectable text, exact vendor regex copy control,
+separate pasted instructions and personal notes. Settings holds raw notes, source
+provenance, metadata recovery and personal milestone tools. Damaged characters
+already present in the public export cannot be reconstructed by guessing.
+
+Copy the complete folder while closed to another writable Windows x64 location.
+No installer, administrator rights, Python or AutoHotkey runtime is needed by
+Guidyr. The .NET runtime and existing application dependencies are bundled.
+Normal relocation/offline local-data tests do not establish a clean-PC or actual
+network-disconnection test. See STABILITY-0.2.1.md and COMPLETION-REPORT.md.
+
+New gameplay acceptance is yours. Development used public/static data and
+Guidyr-owned fixtures/windows only. No game process/memory/files/logs or live game
+screenshots. No hooks into the game, input interception/suppression/forwarding,
+synthetic game inputs or Windows security/network settings changes. Limited mouse
+observation was user-authorized; no GGG approval or enforcement guarantee is claimed.

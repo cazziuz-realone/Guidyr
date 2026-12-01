@@ -1,0 +1,63 @@
+GUIDYR 0.2.0 — INTERACTIVE LEVELING GUIDE
+Guidyr guides. You play.
+
+Run Guidyr.exe from the complete portable folder. Data/UserData holds your
+profiles, accepted-scale hints, settings, personal notes and optional checklists.
+Previous releases and source data are preserved. This release keeps your latest
+active profile; it does not automatically select a different character/build.
+
+F9: show/hide the independent Build Guide. F10: show/hide the passive route.
+The guide has four tabs: Overview, Gems, Transitions, Notes. It appears without
+activating itself; click it deliberately to interact. No input returns focus to
+the game. Use the monitor selector to move it, drag its header, resize a corner,
+or choose Pin placement. Topmost, text scale, position, size and tab persist.
+Keys are configurable under Advanced Diagnostics. Simple mode enables configured
+hotkeys at startup; conflicts are reported. P remains reserved for the game.
+
+OVERVIEW: choose a passive target, source skill snapshot, equipment snapshot or
+personal milestone. Previous/Next is manual. Selecting a linked milestone also
+selects and pins its passive target. Unlinked skill/equipment snapshots leave
+the overlay target alone. No level, point budget or passive confirmation needed.
+There is no assumed one-to-one relationship between trees and skill sets.
+
+GEMS: choose a source skill set if no reliable association exists. That choice
+is saved for the selected milestone. Separate rows represent source socket
+groups, with explicit active/support and enabled/disabled labels, source gem
+levels/quality and expandable requirements. This does not certify every support
+works with every active skill in a group. Socket colors are secondary. Source
+list order is not support priority. Read author notes for explicit priorities.
+
+TRANSITIONS: select From and To snapshots. Add/Remove/Keep/Changed are mechanical
+comparisons, not mandatory author upgrades. Review destination gem requirements,
+original author instructions and any associated source equipment/prerequisites.
+A single endgame set does not become fabricated author leveling stages.
+
+NOTES: original author notes are read-only plain text. Missing metadata can be
+recovered from retained PoB XML without replacing your targets/progress/notes.
+Manually pasted instructions are labeled separately. You may edit/delete your
+general, selected-milestone, gem-setup and transition notes. Optional checklist
+items are stored independently per profile/milestone and never block guidance.
+Create your own optional milestone under Overview when you want a custom link.
+
+ALIGNMENT: fully zoom out, open the tree yourself, F11 to verify/set scale, then
+Accept and lock. Point at your class-start center and F7 for quick translation.
+F10 hide/show preserves compatible alignment. No restart is needed after aligning.
+Accepted-scale hints may allow F7 after restart on the same display/tree context;
+changed/legacy context requires F11 verification. No automatic game view detection.
+
+Optional mouse navigation is OFF until you enable its checkbox. While the aligned
+route is visible in the configured gaming area: middle press reuses F7; L+R drag
+moves Guidyr with pointer displacement; R alone requires the explicit independent
+adjustment unlock. L alone never moves Guidyr. F10 hiding stops observation.
+Native game clamping can diverge; recover with middle/F7. Scale/zoom is not inferred.
+Read TIER1-QUICKSTART.txt for details and observation limitations.
+
+Copy the WHOLE folder while Guidyr is closed. Launch the copy from another writable
+Windows location; notes and checklists travel in Data/UserData. Never overwrite a
+populated portable data folder to add builds. Use existing profile export/import.
+No installer, administrator rights, Python, AutoHotkey or separate .NET runtime
+is intended to be required. This is a self-contained Windows x64 folder.
+
+New gameplay acceptance belongs to you. No game process/memory/files/logs or live
+screenshots were used in this development pass. Limited mouse observation was
+user-authorized; it is not GGG approval or a guarantee about game enforcement.

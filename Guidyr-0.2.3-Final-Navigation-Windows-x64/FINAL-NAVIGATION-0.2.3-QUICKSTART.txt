@@ -1,0 +1,48 @@
+GUIDYR 0.2.3: FINAL NAVIGATION CORRECTIONS
+
+Run Guidyr.exe from the complete portable folder. No installation is required.
+Your selected build, stages, notes and preferences remain in Data/UserData.
+
+Accept the current tree alignment once after opening the application. No restart
+is needed after accepting it. Fully zoom out and check more than one landmark.
+F10 shows/hides the positional route; F9 shows/hides the independent build guide.
+Left-drag follows physical movement after the existing 6-pixel threshold.
+F7 (or middle-click while following is enabled): point at the CLASS START circle
+to recover translation while retaining accepted scale. F11 establishes scale.
+Right-only manual adjustment still requires explicitly unlocking it.
+Settings > Mouse navigation turns following off. The preference defaults to ON.
+
+An offscreen route no longer disables the overlay or stops following. Drag back,
+or use F7 at the class start. Valid alignment is retained. F10 still explicitly
+hides it and stops all navigation observation. Incompatible data still requires
+verification. Do not leave the overlay enabled for screenshot-selection drags or
+unrelated mouse interaction. Guidyr cannot tell what the game actually moved.
+No foreground/game-window observation has been added.
+
+Settings > Record Guidyr diagnostics (temporary) is OFF each application launch.
+Enable only for a short comparison, then disable to close the file. Diagnostics
+contain Guidyr window/resources and derived navigation events, not screenshots,
+raw mouse coordinates or keystrokes. Files: Data/UserData/Diagnostics.
+
+PERSONAL ACCEPTANCE - use the same scene/actions, with diagnostics OFF initially:
+1. Exit Guidyr completely and compare normal mouse movement.
+2. Start Guidyr with only its main window visible; secondary windows hidden.
+3. Compare the floating guide alone, with the positional overlay hidden.
+4. Show the aligned route with Mouse navigation OFF; then compare with it ON.
+5. Make separate left/right/up/down and reversing drags, within native pan limits.
+6. Move the route offscreen and back; toggle F10; change a compatible stage.
+If fighting persists, stop, use the manual fallback, and record a short opt-in
+diagnostic comparison identifying the case. Developer simulations cannot certify
+gameplay smoothness, native clamping, screenshot selection or game frame times.
+
+Expanded gem information separates requirements and acquisition; nonzero stats
+only. Additional source/calculation information is optional. Gem names use the
+pinned 3_30 name/classification catalogue. Ambiguous words require canonical case
+and gem-instruction context. Unknown/wrong-version classifications remain neutral.
+Original author notes, regex, disabled source data and item rarity colors remain.
+
+Keep the whole folder together. Close Guidyr before moving/copying Data/UserData.
+The host and whole-folder relocation were tested; a clean PC without .NET and
+physically disconnected execution remain separate unverified environments.
+Live navigation discrepancies and mouse fighting require personal acceptance.
+The separate resource-optimization release is deferred until after acceptance.

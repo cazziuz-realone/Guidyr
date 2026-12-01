@@ -1,0 +1,4192 @@
+{
+  "TreeVersion": "3_30",
+  "Commit": "5606cc64fa9f15694e69001a52b90aa968d01a86",
+  "Sources": [
+    {
+      "Url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding/5606cc64fa9f15694e69001a52b90aa968d01a86/src/Data/Gems.lua",
+      "Sha256": "3b2a87118b479af1d4fbfa5e8dc580ee20e414288510b9ed41f8a17296c00c61"
+    }
+  ],
+  "GemNames": [
+    {
+      "Name": "Fireball",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Fireball of Radiation",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Fireball",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Ice Nova",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Ice Nova of Frostbolts",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Ice Nova of Deep Freeze",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Ice Nova",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Leap Slam",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Leap Slam of Groundbreaking",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Charged Dash",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Charged Dash of Projection",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blade Flurry",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blade Flurry of Incision",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Holy Sweep",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Holy Sweep of Hammerfalls",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Ground Slam",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Ground Slam of Earthshaking",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Ground Slam",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Cleave",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Cleave of Rage",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Shield Charge",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Enduring Cry",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Double Strike",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Double Strike of Impaling",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Double Strike of Momentum",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Double Strike",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Lacerate",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Lacerate of Butchering",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Lacerate of Haemorrhage",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Elemental Hit",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Elemental Hit of the Spectrum",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Immortal Call",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Immortal Call",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Dual Strike",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Dual Strike of Ambidexterity",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Whirling Blades",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Frenzy",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Frenzy of Onslaught",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Detonate Dead",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Detonate Dead of Scavenging",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Detonate Dead of Chain Reaction",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Detonate Dead",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Volatile Dead",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Volatile Dead of Confinement",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Volatile Dead of Seething",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Unearth",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Split Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Split Arrow of Splitting",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Added Fire Damage",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Faster Attacks",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Greater Multiple Projectiles",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Multiple Projectiles",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Faster Projectiles",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Added Cold Damage",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Additional Accuracy",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Increased Area of Effect",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Added Lightning Damage",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Cold Snap",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Cold Snap of Power",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Cold Snap",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Raise Zombie",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Raise Zombie of Slamming",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Raise Zombie of Falling",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Caustic Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Caustic Arrow of Poison",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blood Rage",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Righteous Fire",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Righteous Fire of Arcane Devotion",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Righteous Fire",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Discharge",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Discharge of Misery",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Portal",
+      "Color": "W",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Breach",
+      "Color": "W",
+      "Support": false
+    },
+    {
+      "Name": "Inspiration",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Increased Critical Strikes",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Increased Critical Damage",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Knockback",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Life Leech",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Mana Leech",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Added Chaos Damage",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Flicker Strike",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Flicker Strike of Power",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Flicker Strike",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Spark",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Spark of the Nova",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Spark of Unpredictability",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Spark",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Stun",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Ice Spear",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Ice Spear of Splitting",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Pierce",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Trap",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Raise Spectre",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Raise Spectre of Transience",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Infernal Blow",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Infernal Blow of Immolation",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Glacial Hammer",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Glacial Hammer of Shattering",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Glacial Hammer",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Frost Wall",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Wall of Force",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Freezing Pulse",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Shock Nova",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Shock Nova of Procession",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Viper Strike",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Viper Strike of the Mamba",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Phase Run",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Melee Physical Damage",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Item Quantity",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Item Rarity",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Faster Casting",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Explosive Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Temporal Chains",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Elemental Weakness",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Warlord's Mark",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Punishment",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Enfeeble",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Assassin's Mark",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Sniper's Mark",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Despair",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Warp",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Lightning Warp",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Skeletons",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Skeletons of Archers",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Skeletons of Mages",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Summon Skeletons",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Heavy Strike",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Heavy Strike of Trarthus",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Dominating Blow",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Dominating Blow of Inspiring",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Rain of Arrows",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Rain of Arrows of Artillery",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Rain of Arrows of Saturation",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Rain of Arrows",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Concentrated Effect",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Minion Damage",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "More Duration",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Cold to Fire",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Combustion",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Minion Speed",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Minion Life",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Elemental Damage with Attacks",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Bloodlust",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Life Gain on Hit",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Firestorm",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Firestorm of Meteors",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Firestorm of Pelting",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Strike",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Strike of Arcing",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Lightning Strike",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Tempest Shield",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Mana-Infused Staff",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Molten Shell",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Molten Shell",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Power Siphon",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Power Siphon of the Archmage",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Power Siphon",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Puncture",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Puncture of Shanking",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Arrow of Electrocution",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Haste",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Haste",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Purity of Elements",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vitality",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Discipline",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Discipline",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Grace",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Grace",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Determination",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Anger",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Hatred",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Wrath",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Burning Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Burning Arrow of Vigour",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Burning Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Elemental Proliferation",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Arrogance",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Clarity",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Clarity",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Culling Strike",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Point Blank",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Iron Grip",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Iron Will",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Damage on Full Life",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Spell Totem",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Blastchain Mine",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Detonate Mines",
+      "Color": "W",
+      "Support": false
+    },
+    {
+      "Name": "Shockwave Totem",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Shockwave Totem of Authority",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Rejuvenation Totem",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Icicle Mine",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Icicle Mine of Fanning",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Icicle Mine of Sabotage",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Conversion Trap",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Bear Trap",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Bear Trap of Skewers",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Chance to Flee",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Fire Trap",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Fire Trap of Blasting",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Decoy Totem",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Devouring Totem",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Ethereal Knives",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Ethereal Knives of Lingering Blades",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Ethereal Knives of the Massacre",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blind",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Ice Shot",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Ice Shot of Penetration",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Creeping Frost",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Creeping Frost of Floes",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Arc",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Arc of Surging",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Arc of Oscillating",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Arc",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Arctic Armour",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Arctic Armour",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Holy Flame Totem",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Holy Flame Totem of Ire",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Ballista Totem",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Fire Penetration",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Cold Penetration",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Lightning Penetration",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Elemental Penetration",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Chain",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Fork",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Returning Projectiles",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Flammability",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Frostbite",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Conductivity",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Storm Burst",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Storm Burst of Repulsion",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Incinerate",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Incinerate of Expanse",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Incinerate of Venting",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Cyclone",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Cyclone of Tumult",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Cyclone",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Multistrike",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Spell Echo",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Melee Splash",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Power Charge On Critical",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Searing Bond",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Searing Bond of Detonation",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Burning Damage",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Elemental Army",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Hextouch",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Reave",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Reave of Refraction",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Reave",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Cast On Critical Strike",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Cast on Melee Kill",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Multiple Traps",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Empower",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Lightning Trap",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Trap of Sparking",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Lightning Trap",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Smoke Mine",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Endurance Charge on Melee Stun",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Animate Guardian",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Animate Guardian of Smiting",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Spectral Shield Throw",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Spectral Shield Throw of Shattering",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Spectral Shield Throw of Trarthus",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Spectral Throw",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Spectral Throw of Materialising",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Spectral Throw of Trarthus",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Spectral Throw",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Slower Projectiles",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Less Duration",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Cast on Death",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Cast when Damage Taken",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Cast when Stunned",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Animate Weapon",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Animate Weapon of Self Reflection",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Animate Weapon of Ranged Arms",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Enhance",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Purity of Fire",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Impurity of Fire",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Purity of Ice",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Impurity of Ice",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Purity of Lightning",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Impurity of Lightning",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Storm Call",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Storm Call of Trarthus",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Storm Call",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Flameblast",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Flameblast of Celerity",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Flameblast of Contraction",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Flameblast",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Barrage",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Barrage of Volley Fire",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Ball Lightning",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Ball Lightning of Orbiting",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Ball Lightning of Static",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vicious Projectiles",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Summon Raging Spirit",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Raging Spirit of Enormity",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Flame Surge",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Flame Surge of Combusting",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Enlighten",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Desecrate",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Flesh Offering",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Bone Offering",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Spirit Offering",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Glacial Cascade",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Glacial Cascade of the Fissure",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Block Chance Reduction",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Molten Strike",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Molten Strike of the Zenith",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Convocation",
+      "Color": "W",
+      "Support": false
+    },
+    {
+      "Name": "Pyroclast Mine",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Pyroclast Mine of Sabotage",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Tornado Shot",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Tornado Shot of Cloudburst",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Generosity",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Herald of Ash",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Herald of Ice",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Herald of Thunder",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Herald of Agony",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Herald of Purity",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Poacher's Mark",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Tendrils",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Tendrils of Eccentricity",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Tendrils of Escalation",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Kinetic Blast",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Kinetic Blast of Clustering",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Blink Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blink Arrow of Bombarding Clones",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blink Arrow of Prismatic Clones",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Mirror Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Mirror Arrow of Bombarding Clones",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Mirror Arrow of Prismatic Clones",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Glacial Shield Swipe",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Swordstorm",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Eviscerate",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Static Strike",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Static Strike of Gathering Lightning",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Physical to Lightning",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Crushing Fist",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Divine Retribution",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vengeful Cry",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Summon Chaos Golem",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Chaos Golem of Hordes",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Chaos Golem of the Maelström",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Ice Golem",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Summon Ice Golem of Hordes",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Summon Ice Golem of Shattering",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Summon Flame Golem",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Summon Flame Golem of Hordes",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Summon Flame Golem of the Meteor",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Summon Lightning Golem",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Lightning Golem of Hordes",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Blasphemy",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Ice Crash",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Ice Crash of Cadence",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Rallying Cry",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Infernal Cry",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Flame Dash",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Flame Dash of Return",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vigilant Strike",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Fortify",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Frost Blades",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Frost Blades of Katabasis",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Ice Bite",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Hypothermia",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Innervate",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Rolling Magma",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Trap and Mine Damage",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Wild Strike",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Wild Strike of Extremes",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Ice Trap",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Ice Trap of Hollowness",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blast Rain",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blast Rain of Trarthus",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Galvanic Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Galvanic Arrow of Energy",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Galvanic Arrow of Surging",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Bladefall",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Bladefall of Volleys",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Bladefall of Impaling",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Bladefall of Trarthus",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blade Vortex",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blade Vortex of the Scythe",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Blade Vortex",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Frost Bomb",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Frost Bomb of Instability",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Frost Bomb of Forthcoming",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Siege Ballista",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Siege Ballista of Splintering",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Siege Ballista of Trarthus",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Orb of Storms",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Orb of Storms of Squalls",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Stone Golem",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Summon Stone Golem of Hordes",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Summon Stone Golem of Safeguarding",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Earthquake",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Earthquake of Amplification",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Critical Strike Affliction",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Contagion",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Contagion of Subsiding",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Contagion of Transference",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Wither",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Blight",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Blight of Contagion",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Blight of Atrophy",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Essence Drain",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Essence Drain of Desperation",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Essence Drain of Wickedness",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Void Manipulation",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Controlled Destruction",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Swift Affliction",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Cluster Traps",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Sunder",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Sunder of Earthbreaking",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Sunder of Trarthus",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Frostbolt",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vortex",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vortex of Projection",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Elemental Focus",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Minefield",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Advanced Traps",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Dark Bargain",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Dark Bargain of Trarthus",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Scorching Ray",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Scorching Ray of Immolation",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Cast while Channelling",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Ignite Proliferation",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Chance to Bleed",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Chance to Poison",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Deadly Ailments",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Decay",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Efficacy",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Vile Toxins",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Maim",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Immolate",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Unbound Ailments",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Brutality",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Ruthless",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Momentum",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Arcane Surge",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Cremation",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Cremation of Exhuming",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Cremation of the Volcano",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Bodyswap",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Bodyswap of Sacrifice",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Tectonic Slam",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Tectonic Slam of Cataclysm",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Infused Channelling",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Volley",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Spell Cascade",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Ancestral Call",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Summon Phantasm",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Mirage Archer",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Vulnerability",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Explosive Trap",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Explosive Trap of Shrapnel",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Explosive Trap of Magnitude",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Siphoning Trap",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Siphoning Trap of Pain",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Flamethrower Trap",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Flamethrower Trap of Stability",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Spire Trap",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Spire Trap of Zapping",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Spire Trap of Overloading",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Seismic Trap",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Seismic Trap of Swells",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Earthquake",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Blight",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Charged Traps",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Charged Mines",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Consecrated Path",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Consecrated Path of Endurance",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Smite",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Smite of Divine Judgement",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Scourge Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Scourge Arrow of Menace",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Toxic Rain",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Toxic Rain of Sporeburst",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Toxic Rain of Withering",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Summon Holy Relic",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Holy Relic of Conviction",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Withering Touch",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Bonechill",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Winter Orb",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Lancing Steel",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Lancing Steel of Spraying",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Storm Brand",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Storm Brand of Indecision",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "War Banner",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Dread Banner",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Shattering Steel",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Shattering Steel of Ammunition",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Multiple Totems",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Armageddon Brand",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Armageddon Brand of Volatility",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Armageddon Brand of Recall",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Brand Recall",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Purifying Flame",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Purifying Flame of Revelations",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Soulrend",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Soulrend of Reaping",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Soulrend of the Spiral",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Bane",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Bane of Condemnation",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Energy Leech",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Wave of Conviction",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Wave of Conviction of Trarthus",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Zealotry",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Divine Ire",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Divine Ire of Holy Lightning",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Divine Ire of Disintegration",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Malevolence",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Intensify",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Unleash",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Steelskin",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Dash",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Bladestorm",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Bladestorm of Uncertainty",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Blood and Sand",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Berserk",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Perforate",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Perforate of Duality",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Perforate of Bloodshed",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Chain Hook",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Chain Hook of Angling",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Chain Hook of Trarthus",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Close Combat",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Shockwave",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Frostblink",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Frostblink of Wintry Blast",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Precision",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Flesh and Stone",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Impale",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Pride",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Pulverise",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Rage",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Cobra Lash",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Summon Carrion Golem",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Carrion Golem of Hordes",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Carrion Golem of Scavenging",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Withering Step",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Plague Bearer",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Feeding Frenzy",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Predator",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Nightblade",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Meat Shield",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Stormblast Mine",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Skitterbots",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "High-Impact Mine",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Infernal Legion",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Pestilent Strike",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Venom Gyre",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Swift Assembly",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Shrapnel Ballista",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Shrapnel Ballista of Steel",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Arrow Nova",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Barrage Support",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Ensnaring Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Artillery Ballista",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Artillery Ballista of Cross Strafe",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Artillery Ballista of Focus Fire",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Greater Volley",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Added Fire Damage",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Ancestral Call",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Brutality",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Burning Damage",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Elemental Damage with Attacks",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Fire Penetration",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Generosity",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Melee Physical Damage",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Melee Splash",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Multistrike",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Added Cold Damage",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Arrow Nova",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Cast On Critical Strike",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Chain",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Cold Penetration",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Deadly Ailments",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Fork",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Greater Multiple Projectiles",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Swift Affliction",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Void Manipulation",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Vicious Projectiles",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Added Chaos Damage",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Added Lightning Damage",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Blasphemy",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Cast While Channelling",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Controlled Destruction",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Hextouch",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Elemental Focus",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Increased Area of Effect",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Lightning Penetration",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Minion Damage",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Spell Cascade",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Spell Echo",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Unbound Ailments",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Unleash",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Empower",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Enlighten",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Awakened Enhance",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Arcane Cloak",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Stormbind",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Stormbind of Teleportation",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Kinetic Bolt",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Kinetic Bolt of Fragmentation",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Blade Blast",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blade Blast of Unloading",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blade Blast of Dagger Detonation",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Spellslinger",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Archmage",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Second Wind",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Arcanist Brand",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Intimidating Cry",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Seismic Cry",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Ancestral Cry",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Penance Brand",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Penance Brand of Dissipation",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Penance Brand of Conduction",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Wintertide Brand",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Earthshatter",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Earthshatter of Fragility",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Earthshatter of Prominence",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "General's Cry",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Fist of War",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Swiftbrand",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Urgent Orders",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Blazing Salvo",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Void Sphere",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Void Sphere of Rending",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Crackling Lance",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Crackling Lance of Branching",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Crackling Lance of Disintegration",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Frost Shield",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Splitting Steel",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Splitting Steel of Ammunition",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Sigil of Power",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Flame Wall",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Impending Doom",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Hexblast",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Hexblast of Contradiction",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Hexblast of Havoc",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Pinpoint",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Hydrosphere",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Trinity",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Exsanguinate",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Exsanguinate of Transmission",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Corrupting Fever",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Bloodthirst",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Reap",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Reap of Butchery",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Petrified Blood",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Cruelty",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Lifetap",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Defiance Banner",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Voltaxic Burst",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Rage Vortex",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Rage Vortex of Berserking",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Spectral Helix",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Spectral Helix of Trarthus",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Battlemage's Cry",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Earthbreaker",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Absolution",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Absolution of Inspiring",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Forbidden Rite",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Forbidden Rite of Soul Sacrifice",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Ambush",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Manabond",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Blade Trap",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blade Trap of Greatswords",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Blade Trap of Laceration",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Storm Rain",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Storm Rain of the Conduit",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Storm Rain of the Fence",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Shield Crush",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Shield Crush of the Chieftain",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Focused Ballista",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Summon Reaper",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Reaper of Revenants",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Summon Reaper of Eviscerating",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Behead",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Boneshatter",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Boneshatter of Complex Trauma",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Boneshatter of Carnage",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Explosive Concoction",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Explosive Concoction of Destruction",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Eye of Winter",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Eye of Winter of Finality",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Eye of Winter of Transience",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Poisonous Concoction",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Poisonous Concoction of Bouncing",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Temporal Rift",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Tornado",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Tornado of Elemental Turbulence",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Energy Blade",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Soul Link",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Flame Link",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Arcane Link",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vampiric Link",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Protective Link",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Intuitive Link",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Destructive Link",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Divine Blessing",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Mark On Hit",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Eternal Blessing",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Overcharge",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Lightning Conduit",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Lightning Conduit of the Heavens",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Galvanic Field",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Galvanic Field of Intensity",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Alchemist's Mark",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Volcanic Fissure",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Volcanic Fissure of Snaking",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Volcanic Fissure",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Frozen Legion",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Frozen Legion of Rallying",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Cleave",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Caustic Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Molten Strike",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Cursed Ground",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Hex Bloom",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Vaal Venom Gyre",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Smite",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Blade Flurry",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Reap",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Animate Weapon",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Lightning Arrow",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Absolution",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Domination",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Ice Shot",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Firestorm",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Vaal Rejuvenation Totem",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Manaforged Arrows",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Prismatic Burst",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Snipe",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Conflagration",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Kinetic Rain",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Kinetic Rain of Impact",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Somatic Shell",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Thunderstorm",
+      "Color": "G",
+      "Support": false
+    },
+    {
+      "Name": "Kinetic Fusillade",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Kinetic Fusillade of Detonation",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Holy Hammers",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Holy Hammers of Spirals",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Shield of Light",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Holy Strike",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Divine Blast",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Divine Blast of Radiance",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Quickstep",
+      "Color": "W",
+      "Support": false
+    },
+    {
+      "Name": "Trauma",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Spellblade",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Devour",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Fresh Meat",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Flamewood",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Corrupting Cry",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Guardian's Blessing",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Sacrifice",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Frigid Bond",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Locus Mine",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Sadism",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Controlled Blaze",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Volatility",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Automation",
+      "Color": "B",
+      "Support": false
+    },
+    {
+      "Name": "Autoexertion",
+      "Color": "R",
+      "Support": false
+    },
+    {
+      "Name": "Sacred Wisps",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Overexertion",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Expert Retaliation",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Rupture",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Greater Spell Cascade",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Eclipse",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Invert the Rules",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Cast on Ward Break",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Vaal Sacrifice",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Greater Spell Echo",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Vaal Temptation",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Machinations",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Pyre",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Bonespire",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Foulgrasp",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Hiveborn",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Scornful Herald",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Cull the Weak",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Greater Ancestral Call",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Fissure",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Hextoad",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Hexpass",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Greater Fork",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Greater Chain",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Lethal Dose",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Companionship",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Divine Sentinel",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Annihilation",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Invention",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Greater Kinetic Instability",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Cooldown Recovery",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Voidstorm",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Void Shockwave",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Eldritch Blasphemy",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Gluttony",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Overheat",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Greater Multistrike",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Congregation",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Frostmage",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Greater Devour",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Greater Unleash",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Pacifism",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Bloodsoaked Banner",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Communion",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Unholy Trinity",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Overloaded Intensity",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Transfusion",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Coursing Current",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Crystalfall",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Encumbrance",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Constriction",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Taxation",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Diminishment",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Disempower",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Lethargy",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Penance",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Nullification",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Mediocrity",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Impotence",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Destitution",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Poverty",
+      "Color": "W",
+      "Support": true
+    },
+    {
+      "Name": "Focused Channelling",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Windburst",
+      "Color": "G",
+      "Support": true
+    },
+    {
+      "Name": "Kinetic Instability",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Living Lightning",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Excommunicate",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Exemplar",
+      "Color": "B",
+      "Support": true
+    },
+    {
+      "Name": "Blessed Call",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Hallow",
+      "Color": "R",
+      "Support": true
+    },
+    {
+      "Name": "Pact of Beidat",
+      "Color": "W",
+      "Support": false
+    },
+    {
+      "Name": "Pact of Ghorr",
+      "Color": "W",
+      "Support": false
+    },
+    {
+      "Name": "Pact of K'Tash",
+      "Color": "W",
+      "Support": false
+    },
+    {
+      "Name": "Pact of Lycia",
+      "Color": "W",
+      "Support": false
+    }
+  ]
+}

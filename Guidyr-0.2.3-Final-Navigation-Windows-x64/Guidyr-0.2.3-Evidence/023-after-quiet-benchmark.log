@@ -1,0 +1,6 @@
+PASS wpf/shell-load-without-show
+PASS wpf/software-tree-render
+PASS wpf/overlay-defaults-without-hwnd
+PASS wpf/compact-defaults-without-show
+Stability benchmark: E:\Codex\2026-11-25\continue-development-of-the-existing-guidyr\work\023-after-quiet-performance.json
+4/4 WPF checks passed. Native checks used Guidyr-owned simulated targets. MUP modes take no desktop captures.

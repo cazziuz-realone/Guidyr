@@ -1,0 +1,19 @@
+  Determining projects to restore...
+  Restored E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Importers\Guidyr.Importers.csproj (in 266 ms).
+  Restored E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Alignment\Guidyr.Alignment.csproj (in 279 ms).
+  Restored E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Core\Guidyr.Core.csproj (in 258 ms).
+  Restored E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.PassiveTree\Guidyr.PassiveTree.csproj (in 266 ms).
+  Restored E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Rendering\Guidyr.Rendering.csproj (in 266 ms).
+  Restored E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Data\Guidyr.Data.csproj (in 266 ms).
+  Restored E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Overlay\Guidyr.Overlay.csproj (in 279 ms).
+  Restored E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.App\Guidyr.App.csproj (in 279 ms).
+  Guidyr.Core -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Core\bin\Release\net10.0\Guidyr.Core.dll
+  Guidyr.Data -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Data\bin\Release\net10.0\Guidyr.Data.dll
+  Guidyr.Importers -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Importers\bin\Release\net10.0\Guidyr.Importers.dll
+  Guidyr.PassiveTree -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.PassiveTree\bin\Release\net10.0\Guidyr.PassiveTree.dll
+  Guidyr.Alignment -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Alignment\bin\Release\net10.0\Guidyr.Alignment.dll
+  Guidyr.Rendering -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Rendering\bin\Release\net10.0-windows\Guidyr.Rendering.dll
+  Guidyr.Overlay -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Overlay\bin\Release\net10.0-windows\Guidyr.Overlay.dll
+  Guidyr.App -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.App\bin\Release\net10.0-windows\win-x64\Guidyr.dll
+  Guidyr.App -> E:\Codex\2026-11-25\continue-development-of-the-existing-guidyr\outputs\Guidyr-0.2.3-Final-Navigation-Windows-x64\
+{"bundled_tree_versions": ["3_29", "3_25", "3_30"], "public_sprite_files": 24, "data_directory": "E:\\Codex\\2026-11-25\\continue-development-of-the-existing-guidyr\\outputs\\Guidyr-0.2.3-Final-Navigation-Windows-x64\\Data"}

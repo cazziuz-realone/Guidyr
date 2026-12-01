@@ -1,0 +1,233 @@
+[
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/data.json",
+    "sha256": "5cc2cfd8a462a7018e81a2b39c497210d861a4ed6782ae05461e31a9cc08bd6e"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/skills-disabled-3.jpg",
+    "file": "public-sprites/3A950F0FB6B71057B1DDEBD4E19E6442601DCDBF439C672D122BBED9B28CD9DA.sprite",
+    "sha256": "28a5200d347eb488ed6a57a8e3b51c61716ec9fbb28bd776030cb3c286ec898a"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/skills-3.jpg",
+    "file": "public-sprites/518EAD453C2A9F110F2E561598CCD2FE754DA2B34CD52D3D6454D8B04D0E26E8.sprite",
+    "sha256": "840d0b3a701c3c129e9fc8d82b688df461490624d435902d4f1cf1b28cd531e3"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/skills-disabled-3.jpg",
+    "file": "public-sprites/3A950F0FB6B71057B1DDEBD4E19E6442601DCDBF439C672D122BBED9B28CD9DA.sprite",
+    "sha256": "28a5200d347eb488ed6a57a8e3b51c61716ec9fbb28bd776030cb3c286ec898a"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/skills-3.jpg",
+    "file": "public-sprites/518EAD453C2A9F110F2E561598CCD2FE754DA2B34CD52D3D6454D8B04D0E26E8.sprite",
+    "sha256": "840d0b3a701c3c129e9fc8d82b688df461490624d435902d4f1cf1b28cd531e3"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/skills-disabled-3.jpg",
+    "file": "public-sprites/3A950F0FB6B71057B1DDEBD4E19E6442601DCDBF439C672D122BBED9B28CD9DA.sprite",
+    "sha256": "28a5200d347eb488ed6a57a8e3b51c61716ec9fbb28bd776030cb3c286ec898a"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/skills-3.jpg",
+    "file": "public-sprites/518EAD453C2A9F110F2E561598CCD2FE754DA2B34CD52D3D6454D8B04D0E26E8.sprite",
+    "sha256": "840d0b3a701c3c129e9fc8d82b688df461490624d435902d4f1cf1b28cd531e3"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/mastery-3.png",
+    "file": "public-sprites/06AE003522B57BCB9ECE52574F056180F2B2640B4EBFD4A93BF7529B64577FDF.sprite",
+    "sha256": "0fa21d63628baa980afaf5211f91b38e694e2030f8edfbe72e1c66a3bbbda9c9"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/mastery-disabled-3.png",
+    "file": "public-sprites/4DB8FC898252579947EBC1BCE3465BDBA8444318086D80E9EF02D1330C3C9070.sprite",
+    "sha256": "f2c47bcd23177f502b4ef271baca072e5ef3bd21e32e8e4279110e7d5f9bf63c"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/mastery-active-selected-3.png",
+    "file": "public-sprites/659BB09B9617D72DE00C885EF07547B533272E045F937C18373F6F6FE3A3844F.sprite",
+    "sha256": "8357b76163221de4a2f6f5d07f2bf5f0fe6552b54c0e02a86516e66b184f8356"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/group-background-3.png",
+    "file": "public-sprites/6F741A7C7D70874EB1BF6BAC21282ACECD708541BF93D38FC23BDCFA8F022F3A.sprite",
+    "sha256": "81346e855858cb6ea44b00bcb670f303a6547ff33de3027d81b1f301a3ad614b"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/ascendancy-3.webp",
+    "file": "public-sprites/8CCB97EAB1ECCA5EDB363064867589D4C3C039D6F9B7E7685DAB016385265970.sprite",
+    "sha256": "966bde805fe33cddb49db94c7c5fc728a95648f0529f08d60357af9e3ae7857e"
+  },
+  {
+    "version": "3_29",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1cc74927e54dae41e34262380d1f9aa9ec02d5d4/assets/frame-3.png",
+    "file": "public-sprites/9CC521355B850D32BAAE665DA190B59163A99F63813E089445280BC8B4C45462.sprite",
+    "sha256": "506b34053cde6616e3a2202970a7c387bc5df6daec2c9813eb09ee82f575cc63"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/data.json",
+    "sha256": "632cdd449a7305f3dfa8016e1748757cea52460d9dc3efcce8c8ff7d1c050fe6"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/skills-disabled-3.jpg",
+    "file": "public-sprites/FBF01C1FD828A81B21F74F54F4C8C0112B5B64B358E96287D30913E20A045F89.sprite",
+    "sha256": "0b38d12d608831f2cea3c2bdca373099359672ed288c5c4f355240f0014f6078"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/skills-3.jpg",
+    "file": "public-sprites/2D9535004A94C54118AFAB1332E74B3486E3632B1C19F49EC10FDC742FFD23B7.sprite",
+    "sha256": "1148170dbf0a3a57de8d57c4f104eb9cd0ca15a71b21031e32ba75ba8c6c75f1"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/skills-disabled-3.jpg",
+    "file": "public-sprites/FBF01C1FD828A81B21F74F54F4C8C0112B5B64B358E96287D30913E20A045F89.sprite",
+    "sha256": "0b38d12d608831f2cea3c2bdca373099359672ed288c5c4f355240f0014f6078"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/skills-3.jpg",
+    "file": "public-sprites/2D9535004A94C54118AFAB1332E74B3486E3632B1C19F49EC10FDC742FFD23B7.sprite",
+    "sha256": "1148170dbf0a3a57de8d57c4f104eb9cd0ca15a71b21031e32ba75ba8c6c75f1"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/skills-disabled-3.jpg",
+    "file": "public-sprites/FBF01C1FD828A81B21F74F54F4C8C0112B5B64B358E96287D30913E20A045F89.sprite",
+    "sha256": "0b38d12d608831f2cea3c2bdca373099359672ed288c5c4f355240f0014f6078"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/skills-3.jpg",
+    "file": "public-sprites/2D9535004A94C54118AFAB1332E74B3486E3632B1C19F49EC10FDC742FFD23B7.sprite",
+    "sha256": "1148170dbf0a3a57de8d57c4f104eb9cd0ca15a71b21031e32ba75ba8c6c75f1"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/mastery-3.png",
+    "file": "public-sprites/479045D83B900281CAFE392D55536D1D7777CB0B097C320A1D9EAF749E444DE4.sprite",
+    "sha256": "390eb3d3d858f3b713a09f44981935ba3a1b7fb58b672c5fe7f0bb8d28d9f0a1"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/mastery-disabled-3.png",
+    "file": "public-sprites/50AAFB7A0B8958C4184ADCFB62A21FFC5609060FF27D242B8C585B6E52180868.sprite",
+    "sha256": "14c6f73dceb21b47f237f90e452c237a849efee99980112dcc4fc080d57433cc"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/mastery-active-selected-3.png",
+    "file": "public-sprites/6F4FD57B71959C91B24D1DEE2A05E10DB55F42A84B322F1192DB8BCC1BA9A5CA.sprite",
+    "sha256": "83ce7edbb75ecfd530cf4534b70b616fc0946d52026cd84d52b1c4507b456cbc"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/group-background-3.png",
+    "file": "public-sprites/1A5D481CC2BC0ABF059D4F0BB0500DFAB356CCF53C1322F1E226A30C69D7A0A6.sprite",
+    "sha256": "81346e855858cb6ea44b00bcb670f303a6547ff33de3027d81b1f301a3ad614b"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/ascendancy-3.png",
+    "file": "public-sprites/1E08DFC04B8E6918C6615234D7FD3A10E30D852BF093DEE544E73BF2BF5F98F9.sprite",
+    "sha256": "d9bbfc689458ce8ad83d8c96ae199bf4af3cd6907fca53516328f76898b9f5ae"
+  },
+  {
+    "version": "3_25",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/1b435e5003808bd9ff65d732350e393e8ec07159/assets/frame-3.png",
+    "file": "public-sprites/89332A8F4777A2FEA130A120F620E793F4071D59DAB7D7D1E522CC747562F0A7.sprite",
+    "sha256": "506b34053cde6616e3a2202970a7c387bc5df6daec2c9813eb09ee82f575cc63"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/data.json",
+    "sha256": "9686b969bbd744a77f13eeadc57bb71be5032b0ed22be1ee4dbf2025649ccab0"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/skills-disabled-3.jpg",
+    "file": "public-sprites/DB33DACA30D843DAB0290CBE505095ED07583DD17A3141AE36384335CDCE21A3.sprite",
+    "sha256": "398173bf9b877ea134141150cff1c5c7bb3aa6897380d81419954915d6263165"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/skills-3.jpg",
+    "file": "public-sprites/546CB53793BDED4CC65DEBE4B97A8FA996EF31BECB4598CBF41B6E423D0A2040.sprite",
+    "sha256": "314342fec3028206fc41d2a1a98c77fe4999fe942147bba96e76adce6ec72b78"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/skills-disabled-3.jpg",
+    "file": "public-sprites/DB33DACA30D843DAB0290CBE505095ED07583DD17A3141AE36384335CDCE21A3.sprite",
+    "sha256": "398173bf9b877ea134141150cff1c5c7bb3aa6897380d81419954915d6263165"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/skills-3.jpg",
+    "file": "public-sprites/546CB53793BDED4CC65DEBE4B97A8FA996EF31BECB4598CBF41B6E423D0A2040.sprite",
+    "sha256": "314342fec3028206fc41d2a1a98c77fe4999fe942147bba96e76adce6ec72b78"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/skills-disabled-3.jpg",
+    "file": "public-sprites/DB33DACA30D843DAB0290CBE505095ED07583DD17A3141AE36384335CDCE21A3.sprite",
+    "sha256": "398173bf9b877ea134141150cff1c5c7bb3aa6897380d81419954915d6263165"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/skills-3.jpg",
+    "file": "public-sprites/546CB53793BDED4CC65DEBE4B97A8FA996EF31BECB4598CBF41B6E423D0A2040.sprite",
+    "sha256": "314342fec3028206fc41d2a1a98c77fe4999fe942147bba96e76adce6ec72b78"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/mastery-3.png",
+    "file": "public-sprites/5DA5A25F3D5197135C5804965403FB8B9F8E824413E37FC2B20D09B3D2BFECCF.sprite",
+    "sha256": "0fa21d63628baa980afaf5211f91b38e694e2030f8edfbe72e1c66a3bbbda9c9"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/mastery-disabled-3.png",
+    "file": "public-sprites/D855E01073A0CDEABBBE280C3700D75189B8DF0B2196218E920543E5147E8833.sprite",
+    "sha256": "f2c47bcd23177f502b4ef271baca072e5ef3bd21e32e8e4279110e7d5f9bf63c"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/mastery-active-selected-3.png",
+    "file": "public-sprites/3509C47BDB98EA958A509D56D69E1A2E6D8E6A11498923A384984D6311C0ACD1.sprite",
+    "sha256": "8357b76163221de4a2f6f5d07f2bf5f0fe6552b54c0e02a86516e66b184f8356"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/group-background-3.png",
+    "file": "public-sprites/65CECDA770E9D058F656C4BB0BD912911CB74F2461201D1870D58761DFC096F4.sprite",
+    "sha256": "81346e855858cb6ea44b00bcb670f303a6547ff33de3027d81b1f301a3ad614b"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/ascendancy-3.webp",
+    "file": "public-sprites/CED5201B1647C8D92DCE520222CB44B1C2F225C63A617D97DFDC319148765C5B.sprite",
+    "sha256": "966bde805fe33cddb49db94c7c5fc728a95648f0529f08d60357af9e3ae7857e"
+  },
+  {
+    "version": "3_30",
+    "source": "https://raw.githubusercontent.com/grindinggear/skilltree-export/550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3/assets/frame-3.png",
+    "file": "public-sprites/94E194E9268AC5F472B8A94CC2A14602CF7E4B163B0C7FAF95FE83D9C353B169.sprite",
+    "sha256": "506b34053cde6616e3a2202970a7c387bc5df6daec2c9813eb09ee82f575cc63"
+  }
+]

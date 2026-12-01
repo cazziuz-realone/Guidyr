@@ -1,0 +1,16 @@
+{
+  "files": 544,
+  "allFilesByteIdentical": true,
+  "profiles": 4,
+  "allOtherProfileDataExact": true,
+  "deliberateTestGuideTabChange": "2 to 3, test copy only",
+  "quickCheck": "ok",
+  "tab": 3,
+  "executableSha256": "06497f495359fff6d05784917a8b22f814425caa1bc888ff5041ae819ee0ef40",
+  "pendingLaunch": false,
+  "launched": true,
+  "recordsExactAfterRestart": true,
+  "settingsExactAfterRestart": true,
+  "guideTabRestored": 3,
+  "captureMetadataExact": true
+}

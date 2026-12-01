@@ -1,0 +1,97 @@
+PASS wpf/shell-load-without-show
+PASS wpf/software-tree-render
+PASS wpf/overlay-defaults-without-hwnd
+PASS wpf/compact-defaults-without-show
+Native origin diagnostic: 66.66666666666667,66.66666666666667, dpi=1.5, calibration=Calibration { Scale = 0.5, X = 190, Y = 190, IsValid = True }, bounds=(90, 90, 1275, 840)
+Native overlay: desktop bounds (90, 90, 1275, 840); DPI 144×144; monitors 2.
+Simulated static overlay harness: CPU 0.000% of total machine; working set 116.8 MiB. Test harness, not standalone app.
+PASS native/overlay-styles-hit-test-focus-position
+Native display origin diagnostic: 80,60, dpi=1.5, calibration=Calibration { Scale = 0.2, X = 5920, Y = 130, IsValid = True }, bounds=(5800, 40, 600, 420)
+Physical display (5760, 0, 2880, 1620): overlay (5800, 40, 600, 420), DPI 144×144; calibrated origin matches.
+Native display origin diagnostic: 80,60, dpi=1.5, calibration=Calibration { Scale = 0.2, X = 160, Y = 130, IsValid = True }, bounds=(40, 40, 600, 420)
+Physical display (0, 0, 3840, 2160): overlay (40, 40, 600, 420), DPI 144×144; calibrated origin matches.
+PASS native/physical-monitor-placement-and-dpi
+Native origin diagnostic: 66.66666666666667,66.66666666666667, dpi=1.5, calibration=Calibration { Scale = 0.5, X = 190, Y = 190, IsValid = True }, bounds=(90, 90, 1275, 840)
+Native overlay: desktop bounds (90, 90, 1275, 840); DPI 144×144; monitors 2.
+Simulated static overlay harness: CPU 0.825% of total machine; working set 125.7 MiB. Test harness, not standalone app.
+PASS native/overlay-styles-hit-test-focus-position
+PASS native/hotkey-conflict-and-release
+Native display origin diagnostic: 80,60, dpi=1.5, calibration=Calibration { Scale = 0.2, X = 5920, Y = 130, IsValid = True }, bounds=(5800, 40, 600, 420)
+Physical display (5760, 0, 2880, 1620): overlay (5800, 40, 600, 420), DPI 144×144; calibrated origin matches.
+Native display origin diagnostic: 80,60, dpi=1.5, calibration=Calibration { Scale = 0.2, X = 160, Y = 130, IsValid = True }, bounds=(40, 40, 600, 420)
+Physical display (0, 0, 3840, 2160): overlay (40, 40, 600, 420), DPI 144×144; calibrated origin matches.
+PASS native/physical-monitor-placement-and-dpi
+Official tree off-screen WPF draw: 40.0 ms / 2735 nodes.
+PASS wpf/real-tree-render-and-profile-reopen
+PASS 013/lock-independent-of-allocation-level-budget-empty-queue-and-disabled-tracking
+PASS 013/locked-selection-endpoints-and-restart-persist-without-rewriting-progress
+PASS 013/legacy-settings-migrate-additively-to-milestone-default
+013 repeated hide/show: 4.57 ms per cycle (UI harness, no capture).
+PASS 013/visible-route-reuse-empty-queue-offscreen-next-explicit-commands-and-no-capture
+013 next milestone + relock/render: 170.87 ms including dispatcher wait.
+PASS 013/compatible-milestone-switch-preserves-visible-calibration-and-full-build-is-queue-independent
+PASS 013/known-monitor-or-tree-data-change-invalidates-and-restart-is-unverified
+013 minimal branch first software render: 0.77 ms.
+PASS 013/solid-blue-lines-no-normal-rings-no-artwork-and-optional-multiple-gold-endpoints
+PASS 013/clipped-crossing-segments-and-arcs-with-both-endpoints-offscreen
+PASS 013/hotkey-actions-show-hide-toggle-stale-next-and-P-rejected
+PASS 013/retained-static-image-timeout-status-and-clear-are-accurate
+013 marker observed (5898, 138, 64, 64), requested center Coordinate { X = 5930, Y = 170 }.
+013 moved marker (5918, 158, 64, 64); DPI 144.
+013 moved marker (158, 158, 64, 64); DPI 144.
+PASS 013/marker-native-size-and-center-match-explicit-physical-position
+PASS 013/wizard-restores-reference-identities-positions-and-translation-scale-verification
+Seeded isolated GUI test profile with a real public build and exact tree. C:\Users\shado\AppData\Local\Temp\Guidyr-hollow-ui-f8fc3292e9824e6a84711deb6f7cd2c4
+Hollow Palm offline/restart: 1 original stage, 131 targets, 112 supported positions, 103 ordinary edges; Ranger/custom records retained; zero capture calls.
+PASS hollow/bundled-selector-offline-save-restart-dedup-and-existing-builds-preserved
+Hollow Palm software overlay: 8915 blue pixels; explicit outer endpoints add 211 gold pixels; no generated cluster edge rendered.
+PASS hollow/blue-only-real-subset-and-outer-socket-gold-endpoints-render
+MUP 10 locked hide/show cycles: 44.4 ms total; no capture.
+PASS mup/default-Hollow-simple-visible-with-zero-points-unlocked-target-lock-adjust-persist-no-capture
+PASS mup/invalid-and-outside-viewport-are-explained-without-changing-transform
+Lightning Arrow offline import/tree/plan: 38.8 ms
+Lightning Arrow 10 hide/show cycles: 47.8 ms; 933 blue pixels; transparent corner; zero captures.
+PASS lightning/offline-selector-snapshot-guide-profile-switch-restart-dedup-and-minimal-shared-overlay
+Toxic Rain cold offline selection/tree/planning: 160.2 ms
+PASS toxic/level-1-5-12-guide-progression-independent-Hollow-state-and-restart
+PASS toxic/shared-overlay-synthetic-alignment-hide-show-and-profile-switch-stales-without-capture
+Toxic Rain shared overlay: green 97, gold 94, blue 2328 pixels; transparent corner.
+PASS toxic/shared-surface-renders-confirmed-next-and-target-colors
+PASS profiles/deleting-current-profile-does-not-resurrect-it-while-saving-outgoing-preferences
+Owned navigation: all four chord orders matched unclamped displacement; native clamp deliberately diverged. No desktop input adapter installed.
+PASS navigation/owned-window-adapter-chords-press-release-orders-physical-delta-hide-clamp
+PASS navigation/one-cursor-sample-class-anchor-scale-lock-hide-show-profile-milestone-restart-no-capture
+PASS 016/opt-in-middle-once-linked-preserves-scale-hidden-disabled-closed-zero-observation
+Companion visible=True, ShowActivated=False, IsActive=False, focusTarget=True, icon=True, nativeForegroundUnchanged=True, targetWasForeground=True, guideIsForeground=False
+Restored guide on mixed-DPI monitor without activation: (30, 30, 1020, 1140)
+Guide ten hide/show cycles: 321.8 ms
+PASS 020/guide-hotkey-independent-no-activate-four-tabs-notes-links-associations-checklists-refresh-restart
+STAGE visible=True, accepted=Calibration { Scale = 0.217, X = 1392.81511, Y = 663.59269, IsValid = True }, surface=Calibration { Scale = 0.217, X = 1392.81511, Y = 663.59269, IsValid = True }, routeMatches=True, stage=True, navigation=True, lock=True, status=Milestone route visible · accepted view reused. F10 hides/shows.
+022 stage transactions: main/guide forward/back, compatible exact pan/scale/lock, hidden stays hidden; hide wins over pending completion.
+PASS 022/single-left-stage-switch-main-guide-hide-during-pending-switch-exact-placement
+GUIDE hidden overlay=False, reads 2 to 2, stage=MrRonit · Lvl 21-32 · verified 3.30 port, status=Overlay hidden · accepted calibration retained. Show reuses this unchanged view without capture.
+Hidden immediate reads 5/5, renders 2/2
+022 isolation: no Guidyr HWND, main-only, both-hidden, navigation off/on, guide-only, after-drag hidden, during-drag hidden. Owned target hit-test retained; hidden reads/redraws zero.
+PASS 022/eight-owned-isolation-states-hidden-during-drag-no-capture-or-stale-polling
+022 diagnostics: explicit start/stop, own windows/counters/CPU only; no prohibited cursor/input/process imports in application assemblies.
+PASS 022/temporary-diagnostics-own-state-only-disabled-by-default-and-stoppable
+022 guide: disabled rows/counts absent, canonical names and per-link readable changes, colored selectable author text, main-only editors with dirty-context isolation.
+PASS 022/player-guide-disabled-absent-per-link-transitions-semantic-runs-notes-management
+023 recorded bounds: 288 physical landmark comparisons; max error 0.317915px. No universal multiplier. These are owned-window checks, not native PoE displacement measurements.
+PASS 023/recorded-canvas-rebases-landmarks-exact-at-current-display-dpi
+023 offscreen route retains requested/native visibility; reverse update recovers; explicit hide stops polling/render/position; normal show recovers accepted transform.
+PASS 023/offscreen-keeps-request-and-recovers-without-obscure-controls
+023 event sequence: diagnostics-started, sample, visibility-requested, visibility-changed, gesture-started, drag-threshold-crossed, gesture-ended, canvas-rebased, route-viewport, visibility-requested, visibility-changed
+PASS 023/event-diagnostics-reasons-invariants-no-raw-input-history
+023 normal guide bindings: compact requirements, optional technical details, complete pinned names, min-width/max-scale layout.
+PASS 023/compact-requirements-and-complete-note-colors-render-at-max-scale
+021 display (5760, 0, 2880, 1620), DPI 144: correct physical drag; zero native moves/geometry rebuilds; hidden zero polls/redraws.
+021 display (0, 0, 3840, 2160), DPI 144: correct physical drag; zero native moves/geometry rebuilds; hidden zero polls/redraws.
+PASS 022/physical-left-drag-both-displays-cached-geometry-native-hidden-polling
+021 guide: independent minimize/hide; all 8 native resize regions; horizontal/vertical sizes; ten exact placement cycles; own capture released.
+PASS 021/independent-standard-chrome-all-eight-resize-hit-tests-placement-pin-hidden-capture
+021 hidden HWNDs do not intercept owned target; repeated marker coordinates cause zero positioning; pending notes flush into old profile only.
+PASS 021/hidden-hwnd-hit-testing-marker-noop-and-pending-note-profile-isolation
+021 UI: horizontal tabs at minimum width/max scale; current/next 3 to4; same-set concise; raw/regex exact; four rendered guide tabs.
+PASS 021/compact-tabs-current-next-notes-regex-and-raw-source-preservation
+47/47 WPF checks passed. Native checks used Guidyr-owned simulated targets. MUP modes take no desktop captures.

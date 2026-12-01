@@ -1,0 +1,43 @@
+GUIDYR 0.1.6 — TIER 1 COMPLETION
+Guidyr guides. You play.
+
+Keep the complete portable folder; run Guidyr.exe. Your database/settings and
+caches are in Data/UserData. Original releases and data are preserved.
+
+F11: verify/set scale at fully zoomed-out tree view, then Accept and lock.
+F7: point at the class-start center and quickly align (user-confirmed in0.1.5).
+F10: show/hide; hiding stops all mouse observation immediately.
+
+MOUSE NAVIGATION is explicitly opt-in using the top checkbox. It runs only while
+the aligned positional overlay is visible. Default scope is the selected gaming
+monitor; restrict it to your passive-tree area under Advanced / Diagnostics.
+No observation happens while hidden, disabled, aligning, or closed.
+
+Middle-click: align the selected build's base-class start at the pointer once
+per observed press. It uses the same working F7 engine and keeps scale unchanged.
+All seven base classes use their exact-version tree starting coordinates.
+Left alone: normal native game interaction; Guidyr does not move.
+Left+right drag: native left drag remains untouched; Guidyr follows displacement.
+Right alone: independent translation only after explicitly unlocking that
+adjustment under Advanced / Diagnostics. Scale stays locked.
+
+Both chord press/release orders are supported; held buttons when enabling/showing
+must be released before a new gesture. Leaving the configured area cancels drag.
+Native movement clamping can diverge: recover with middle-click or F7.
+One point cannot determine zoom. Synchronized zoom is not implemented.
+
+The permitted observer reads only physical L/R/M high-order button states and a
+cursor position when a button/drag needs it. A bounded16ms UI timer is used; idle
+ticks do not sample cursor position or redraw. A press shorter than a polling
+interval, or a delayed UI thread, can be missed. No mouse history is stored.
+No hooks, interception, suppression, input forwarding or game inputs are used.
+
+Limited mouse observation was explicitly authorized by the user for this pass.
+That authorization is not GGG approval or a guarantee about game enforcement.
+No game process/memory/files/logs/screens were inspected during development.
+Actual gameplay acceptance of new mouse gestures is the user's responsibility.
+
+227/227 offline tests and32/32 native/WPF tests passed, using synthetic input and
+Guidyr-owned targets. Existing F7, icon, portable data, profiles, minimal routes
+and old regression suites are preserved. Physical96/144DPI placement and anchor
+math96/144/192DPI/negative origins are covered. Live game testing is not claimed.

@@ -1,0 +1,8 @@
+PASS wpf/shell-load-without-show
+PASS wpf/software-tree-render
+PASS wpf/overlay-defaults-without-hwnd
+PASS wpf/compact-defaults-without-show
+022 baseline recorded bounds: 288 physical landmark comparisons; max error 0.317915px. No universal multiplier. These are owned-window checks, not native PoE displacement measurements.
+PASS 023/recorded-canvas-rebases-landmarks-exact-at-current-display-dpi
+Stability benchmark: E:\Codex\2026-11-25\continue-development-of-the-existing-guidyr\work\023-before-performance.json
+5/5 WPF checks passed. Native checks used Guidyr-owned simulated targets. MUP modes take no desktop captures.

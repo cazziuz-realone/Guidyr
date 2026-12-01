@@ -1,0 +1,16 @@
+[
+  {
+    "repository": "https://github.com/Lailloken/Exile-UI",
+    "commit": "535086b120c7f6b8c669903a0660c1a1c341f1e6",
+    "license": "MIT",
+    "file": "Lailloken-Exile-UI-MIT.txt",
+    "sha256": "2ac84b10b1777dc8bd96074569320e8bb85e08a77d45afb75c72060843a1293e"
+  },
+  {
+    "repository": "https://github.com/Kandro78/poe-tree-overlay",
+    "commit": "5e1558ff652bec8091e914644dfb081c762af978",
+    "license": "MIT",
+    "file": "Kandro78-poe-tree-overlay-MIT.txt",
+    "sha256": "413d7aecf30f01407c60dde2134cbfb57061c22d6f1336e28549426ba243ab8d"
+  }
+]

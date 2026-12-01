@@ -1,0 +1,35 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Guidyr.Core -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Core\bin\Debug\net10.0\Guidyr.Core.dll
+  Guidyr.Data -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Data\bin\Debug\net10.0\Guidyr.Data.dll
+  Guidyr.Importers -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Importers\bin\Debug\net10.0\Guidyr.Importers.dll
+  Guidyr.PassiveTree -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.PassiveTree\bin\Debug\net10.0\Guidyr.PassiveTree.dll
+  Guidyr.Alignment -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Alignment\bin\Debug\net10.0\Guidyr.Alignment.dll
+  Guidyr.Rendering -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Rendering\bin\Debug\net10.0-windows\Guidyr.Rendering.dll
+  Guidyr.Overlay -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Overlay\bin\Debug\net10.0-windows\Guidyr.Overlay.dll
+  Guidyr.App -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.App\bin\Debug\net10.0-windows\Guidyr.dll
+  Guidyr.Scenarios -> E:\Codex\2026-11-25\new-chat\Guidyr\tests\Guidyr.Scenarios\bin\Debug\net10.0\Guidyr.Scenarios.dll
+  Guidyr.OfflineChecks -> E:\Codex\2026-11-25\new-chat\Guidyr\tests\Guidyr.OfflineChecks\bin\Debug\net10.0\Guidyr.OfflineChecks.dll
+  Guidyr.UiChecks -> E:\Codex\2026-11-25\new-chat\Guidyr\tests\Guidyr.UiChecks\bin\Debug\net10.0-windows\Guidyr.UiChecks.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:31.06
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  Guidyr.Core -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Core\bin\Debug\net10.0\Guidyr.Core.dll
+  Guidyr.Importers -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Importers\bin\Debug\net10.0\Guidyr.Importers.dll
+  Guidyr.Data -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Data\bin\Debug\net10.0\Guidyr.Data.dll
+  Guidyr.PassiveTree -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.PassiveTree\bin\Debug\net10.0\Guidyr.PassiveTree.dll
+  Guidyr.Alignment -> E:\Codex\2026-11-25\new-chat\Guidyr\src\Guidyr.Alignment\bin\Debug\net10.0\Guidyr.Alignment.dll
+  Guidyr.Scenarios -> E:\Codex\2026-11-25\new-chat\Guidyr\tests\Guidyr.Scenarios\bin\Debug\net10.0\Guidyr.Scenarios.dll
+E:\Codex\2026-11-25\new-chat\Guidyr\tests\Guidyr.Tests\RefinementTests.cs(32,297): warning xUnit2031: Do not use a Where clause to filter before calling Assert.Single. Use the overload of Assert.Single that accepts a filtering function. (https://xunit.net/xunit.analyzers/rules/xUnit2031) [E:\Codex\2026-11-25\new-chat\Guidyr\tests\Guidyr.Tests\Guidyr.Tests.csproj]
+  Guidyr.Tests -> E:\Codex\2026-11-25\new-chat\Guidyr\tests\Guidyr.Tests\bin\Debug\net10.0\Guidyr.Tests.dll
+Test run for E:\Codex\2026-11-25\new-chat\Guidyr\tests\Guidyr.Tests\bin\Debug\net10.0\Guidyr.Tests.dll (.NETCoreApp,Version=v10.0)
+A total of 1 test files matched the specified pattern.
+WARNING: Overwriting results file: E:\Codex\2026-11-25\new-chat\Guidyr\tests\Guidyr.Tests\TestResults\offline.trx
+Results File: E:\Codex\2026-11-25\new-chat\Guidyr\tests\Guidyr.Tests\TestResults\offline.trx
+
+Passed!  - Failed:     0, Passed:   284, Skipped:     0, Total:   284, Duration: 27 s - Guidyr.Tests.dll (net10.0)

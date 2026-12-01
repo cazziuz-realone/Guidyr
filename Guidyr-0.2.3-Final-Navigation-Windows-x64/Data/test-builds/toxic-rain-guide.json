@@ -1,0 +1,94 @@
+{
+  "VerifiedTreeVersion": "3_30",
+  "Milestones": [
+    {
+      "Id": "starter",
+      "MinLevel": 1,
+      "MaxLevel": 3,
+      "Title": "Start with Caustic Arrow",
+      "Origin": 1,
+      "Advice": "Author skill set: Caustic Arrow. Supplement: use the single green socket first; the source also lists future supports. Pierce needs level 4 and Void Manipulation needs 8. Do not equip the whole leveling item set at level 1. Use any usable bow until Quill Rain is available."
+    },
+    {
+      "Id": "pierce",
+      "MinLevel": 4,
+      "MaxLevel": 4,
+      "Title": "Add an available support",
+      "Origin": 1,
+      "Advice": "Supplement: Caustic Arrow + Pierce in linked green sockets if acquired. Pierce is a Ranger Mercy Mission reward; gem level 1 has no attribute requirement in the checked 3.30 data. Two sockets must actually be linked; do not assume links from character level."
+    },
+    {
+      "Id": "quill",
+      "MinLevel": 5,
+      "MaxLevel": 7,
+      "Title": "Equip Quill Rain",
+      "Origin": 1,
+      "Advice": "Author leveling bow: Quill Rain. Verified item minimum: level 5, 26 Dexterity. Supplement: continue Caustic Arrow + Pierce; a usable 2-link is enough to start. The author snapshot shows six green sockets, an eventual goal rather than a guaranteed level-5 item. Check the actual item sockets/links and requirements."
+    },
+    {
+      "Id": "early-supports",
+      "MinLevel": 8,
+      "MaxLevel": 11,
+      "Title": "Develop the starter links",
+      "Origin": 1,
+      "Advice": "Author early group: Caustic Arrow + Pierce + Void Manipulation (G-G-G). Void Manipulation requires character level 8 and completion/access to its quest reward. Clarity begins at 10 if acquired; use a low gem level to manage reservation. Use a mana flask. Supplement: add only supports and utility gems that fit your sockets and mana."
+    },
+    {
+      "Id": "toxic-rain",
+      "MinLevel": 12,
+      "MaxLevel": 17,
+      "Title": "Transition to Toxic Rain",
+      "Origin": 1,
+      "Advice": "Author transition: self-attacked Toxic Rain, with Mirage Archer and Void Manipulation in linked green sockets if available. Toxic Rain gem level 1 needs level 12 and 33 Dexterity. Ranger obtains the normal gem from Nessa/The Siren’s Cadence at the Cavern of Wrath. Vicious Projectiles appears in this source set but cannot be used before level 18. Do not substitute Toxic Rain of Withering for the starting gem."
+    },
+    {
+      "Id": "campaign-links",
+      "MinLevel": 18,
+      "MaxLevel": 33,
+      "Title": "Grow the Toxic Rain links",
+      "Origin": 1,
+      "Advice": "Author main group: Toxic Rain + Mirage Archer + Void Manipulation + Vicious Projectiles (G-G-G-G); Vicious Projectiles gem level 1 needs level 18 and 33 Dexterity. Use available links, not a promised 4-link. Author also includes secondary Caustic Arrow utility and auras. Supplement: add utility gradually and preserve enough unreserved mana; an item/gem level minimum does not verify your attributes or quest unlocks."
+    },
+    {
+      "Id": "campaign",
+      "MinLevel": 34,
+      "MaxLevel": 67,
+      "Title": "Finish the campaign",
+      "Origin": 1,
+      "Advice": "Author Level 33–70 skill set and Act 3/5/7/10 passive snapshots are available. Supplement: select the tree for your actual campaign progress; the within-stage next-node order is generated. Quill Rain remains a campaign/early-map option. Improve life, elemental resistances, movement speed and mana sustain before expensive damage upgrades. Act 5 and Act 10 each impose a permanent −30% resistance penalty; recheck equipment after each."
+    },
+    {
+      "Id": "early-maps",
+      "MinLevel": 68,
+      "MaxLevel": 84,
+      "Title": "Early mapping",
+      "Origin": 1,
+      "Advice": "Author Early Maps tree, Early Endgame skills/gear, and a crafted Short Bow example are preserved. Supplement: campaign completion, not level alone, unlocks maps; select Maps in campaign progress only when appropriate. After Act 10 the total resistance penalty is −60%; target the usual 75% elemental caps with gear. Check life and sustainable Toxic Rain mana cost before upgrading links. Quill Rain is viable while a replacement is unaffordable."
+    },
+    {
+      "Id": "endgame",
+      "MinLevel": 85,
+      "MaxLevel": 100,
+      "Title": "Develop the endgame target",
+      "Origin": 1,
+      "Advice": "Author Endgame tree (stage 7) is the last fully supported ordinary target; all later source variants are also retained with warnings. Author bow upgrades add gem levels and chaos damage-over-time scaling. Supplement: compare actual links, attack speed, damage-over-time multiplier, gem levels and mana cost in PoB before replacing Quill Rain; Guidyr does not calculate DPS or certify a universal upgrade level. Cluster/tattoo/Thread of Hope/Forbidden mechanics must not be treated as ordinary connections."
+    }
+  ],
+  "Advice": [
+    "Authored data: ten 3.30 passive snapshots, seven gem sets, five gear sets, original item text and mastery/jewel bindings. Level ranges on this page are supplementary checkpoints; author snapshot names and source skill/gear titles remain unchanged. There is no authored per-node allocation order; next-node order is generated from validated connections.",
+    "Supplement — bow: Quill Rain at level 5 / 26 Dexterity; use available links. Do not buy or craft anything automatically. Later author examples use gem-level and chaos damage-over-time modifiers. A six-link source snapshot is not an early socket guarantee.",
+    "Supplement — quiver: life, needed resistances, attack speed, then damage-over-time multiplier where available. Helmet/body/gloves: life and resistances first, evasion/suppression where practical; author endgame mana/reservation modifiers are later goals. Boots: movement speed, life and resistances.",
+    "Supplement — belt: life and resistances; rings/amulet: life, resistances, missing Strength/Intelligence and mana sustain. Source crafted non-channeling-skill mana-cost reductions are later options, not assumed early equipment. Avoid losing required attributes when changing gear.",
+    "Supplement — flasks: a current life flask, mana flask until sustain is solved, movement/defensive utility; manually check bleed/freeze/curse coverage and actual flask modifiers. Guidyr does not operate flasks. Jewels: life and applicable chaos/damage-over-time/attack-speed modifiers; use only allocated sockets and inspect special-jewel warnings.",
+    "Author notes: early Primal Spirit/low Clarity for mana; later mana-cost reduction and reservation planning. The 37–43% area-of-effect target in the endgame notes is not a level-1 requirement. Utility gems and auras are optional until sockets, attributes and mana permit.",
+    "Supplement — campaign: Acts 5 and 10 each apply −30% resistances (total −60%). Recheck the usual 75% elemental resistance caps after each; keep life/resistance gear rather than chasing damage alone. Campaign act is entered manually, independently from level.",
+    "Acquisition: gem minimum levels/attributes are checked against pinned current PoB data. Early Caustic Arrow/Pierce/Void Manipulation/Toxic Rain rewards are separately checked. Normal gems can be obtained through trade/drop or Lilly after Fallen from Grace; earlier class-specific quest/vendor availability for every utility gem is not exhaustively verified. Vaal, transfigured and exceptional gems have separate acquisition. Source gem levels/quality are targets, never claimed as owned.",
+    "Reference sources: https://pobb.in/gzVTJCkWXFan ; https://mobalytics.gg/poe/builds/toxic-rain-pathfinder ; https://poedb.tw/us/Quill_Rain ; https://poedb.tw/us/Toxic_Rain ; https://poedb.tw/us/Pierce_Support ; https://poedb.tw/us/The_Caged_Brute ; https://www.poewiki.net/wiki/Lilly_Roth ; https://www.poewiki.net/wiki/Kitava,_the_Insatiable"
+  ],
+  "Limitations": [
+    "Stages 8–10 contain unsupported special allocation data. Generated cluster nodes, tattoo stat changes, Thread of Hope radius allocations and Forbidden-jewel effects are not reconstructed. Keep stages 1–7 for validated next-node progression; later safe milestone subsets remain explicitly warned. No alternate official tree or invented connection is substituted.",
+    "The source gives snapshot node sets, not a per-node allocation order or exact character level for every tree. Ascendancy appearance by snapshot is shown; within-snapshot lab/notable order is not authored. Completing a local milestone does not allocate any game points.",
+    "Level-compatible gem ceilings assume you can meet the displayed attributes; current player attributes, sockets, inventory, quests, item prices and DPS are not read. Rare-item requirements shown are base/source minima; modifiers and socketed gems can raise actual requirements. No exact optimal bow replacement level is claimed.",
+    "Normal gem vendor unlocks beyond the checked early rewards are not exhaustively verified; use the acquisition notes and actual vendor/quest availability. Source notes include historical text; guide panel supplements are labeled and do not silently rewrite original export."
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "targetVersion": "3_30",
+  "officialCommit": "550fb34ae7fca9ec4d760a2ac845bb2ba1032ec3",
+  "officialSha256": "9686b969bbd744a77f13eeadc57bb71be5032b0ed22be1ee4dbf2025649ccab0",
+  "primary": {
+    "url": "https://pobb.in/0qoBhvxzdzlt",
+    "author": "MrRonit",
+    "sourceVersion": "3_26",
+    "originalSha256": "b6d19c8d208010d00b14d22e6cd5c6037e127e0df7673dfcdbf1acc38824d148"
+  },
+  "optionalEndgame": {
+    "url": "https://pobb.in/3-Nb9F8iBHuz",
+    "author": "Fubgun",
+    "sourceVersion": "3_28",
+    "originalSha256": "e7b615ae64063c6894361dc8d51fc1291fb2051c2979cc1da83790b4db4a578d"
+  },
+  "archiveReference": {
+    "url": "https://pobarchives.com/build/nBP6KytV",
+    "linkedExport": "https://pobb.in/i6mhLicgtpWs",
+    "sourceVersion": "3_29",
+    "usedAsCampaign": false
+  },
+  "nodeSetsChanged": false,
+  "masteryChoicesChanged": false,
+  "sourceNodeEffectChanges": [
+    {
+      "id": 4944,
+      "field": "stats",
+      "old": [
+        "10% increased Evasion Rating and Armour",
+        "15% increased Effect of Onslaught on you"
+      ],
+      "new": [
+        "10% increased Evasion Rating and Armour",
+        "15% increased Effect of [Onslaught] on you"
+      ]
+    },
+    {
+      "id": 5443,
+      "field": "stats",
+      "old": [
+        "75% increased Effect of your Marks",
+        "25% less Damage taken from other Enemies near your Marked Enemy",
+        "Your Mark Transfers to another Enemy when Marked Enemy dies"
+      ],
+      "new": [
+        "75% increased Effect of your Marks",
+        "25% less Damage taken from other Enemies near your Marked Enemy",
+        "Your Mark Transfers to another Enemy within 3 metres when Marked Enemy dies"
+      ]
+    },
+    {
+      "id": 10840,
+      "field": "name",
+      "old": "Attack Mana Cost",
+      "new": "Attack Cost Efficiency"
+    },
+    {
+      "id": 10840,
+      "field": "stats",
+      "old": [
+        "8% reduced Mana Cost of Attacks"
+      ],
+      "new": [
+        "15% increased Cost Efficiency of Attacks"
+      ]
+    },
+    {
+      "id": 13935,
+      "field": "stats",
+      "old": [
+        "Gain 2 Mana per Enemy Hit with Attacks",
+        "15% reduced Mana Cost of Attacks"
+      ],
+      "new": [
+        "Gain 2 Mana per Enemy Hit with Attacks",
+        "25% increased Cost Efficiency of Attacks"
+      ]
+    },
+    {
+      "id": 18703,
+      "field": "stats",
+      "old": [
+        "30% increased Effect of Onslaught on you",
+        "10% chance to gain Onslaught for 4 seconds on Kill",
+        "30% increased Armour and Evasion Rating during Onslaught"
+      ],
+      "new": [
+        "30% increased Effect of [Onslaught] on you",
+        "10% chance to gain [Onslaught] for 4 seconds on Kill",
+        "30% increased Armour and Evasion Rating during [Onslaught]"
+      ]
+    },
+    {
+      "id": 42104,
+      "field": "stats",
+      "old": [
+        "4% increased Attack Speed",
+        "10% increased Global Accuracy Rating"
+      ],
+      "new": [
+        "4% increased Attack Speed",
+        "10% increased Accuracy Rating"
+      ]
+    },
+    {
+      "id": 49621,
+      "field": "stats",
+      "old": [
+        "6% increased Attack Speed",
+        "+100 to Accuracy Rating",
+        "20% increased Global Accuracy Rating"
+      ],
+      "new": [
+        "6% increased Attack Speed",
+        "+100 to Accuracy Rating",
+        "20% increased Accuracy Rating"
+      ]
+    },
+    {
+      "id": 53002,
+      "field": "stats",
+      "old": [
+        "10% increased Evasion Rating and Armour",
+        "15% increased Effect of Onslaught on you"
+      ],
+      "new": [
+        "10% increased Evasion Rating and Armour",
+        "15% increased Effect of [Onslaught] on you"
+      ]
+    },
+    {
+      "id": 54142,
+      "field": "stats",
+      "old": [
+        "8% increased Attack Speed",
+        "15% increased Global Accuracy Rating",
+        "+20 to Dexterity"
+      ],
+      "new": [
+        "8% increased Attack Speed",
+        "+20 to Dexterity",
+        "15% increased Accuracy Rating"
+      ]
+    },
+    {
+      "id": 57080,
+      "field": "stats",
+      "old": [
+        "4% increased Attack Speed",
+        "10% increased Global Accuracy Rating"
+      ],
+      "new": [
+        "4% increased Attack Speed",
+        "10% increased Accuracy Rating"
+      ]
+    }
+  ],
+  "validation": [
+    {
+      "source": "0qoBhvxzdzlt",
+      "stages": [
+        {
+          "name": "Lvl 1-12",
+          "originalVersion": "3_26",
+          "nodes": 17,
+          "missing": [],
+          "invalidMasteries": [],
+          "queueCount": 15,
+          "unreachable": [],
+          "warnings": []
+        },
+        {
+          "name": "Lvl 12-21",
+          "originalVersion": "3_26",
+          "nodes": 26,
+          "missing": [],
+          "invalidMasteries": [],
+          "queueCount": 24,
+          "unreachable": [],
+          "warnings": []
+        },
+        {
+          "name": "Lvl 21-32",
+          "originalVersion": "3_26",
+          "nodes": 41,
+          "missing": [],
+          "invalidMasteries": [],
+          "queueCount": 39,
+          "unreachable": [],
+          "warnings": []
+        },
+        {
+          "name": "Lvl 32-50",
+          "originalVersion": "3_26",
+          "nodes": 67,
+          "missing": [],
+          "invalidMasteries": [],
+          "queueCount": 65,
+          "unreachable": [],
+          "warnings": []
+        },
+        {
+          "name": "Lvl 56 (Minor Respec)",
+          "originalVersion": "3_26",
+          "nodes": 78,
+          "missing": [],
+          "invalidMasteries": [],
+          "queueCount": 76,
+          "unreachable": [],
+          "warnings": []
+        },
+        {
+          "name": "Lvl 56-67",
+          "originalVersion": "3_26",
+          "nodes": 97,
+          "missing": [],
+          "invalidMasteries": [],
+          "queueCount": 95,
+          "unreachable": [],
+          "warnings": []
+        },
+        {
+          "name": "Lvl 78",
+          "originalVersion": "3_26",
+          "nodes": 109,
+          "missing": [],
+          "invalidMasteries": [],
+          "queueCount": 107,
+          "unreachable": [],
+          "warnings": []
+        }
+      ]
+    },
+    {
+      "source": "3-Nb9F8iBHuz",
+      "stages": [
+        {
+          "name": "Entering maps",
+          "originalVersion": "3_28",
+          "nodes": 104,
+          "missing": [],
+          "invalidMasteries": [],
+          "queueCount": 102,
+          "unreachable": [],
+          "warnings": []
+        },
+        {
+          "name": "Crit swap",
+          "originalVersion": "3_28",
+          "nodes": 118,
+          "missing": [],
+          "invalidMasteries": [],
+          "queueCount": 116,
+          "unreachable": [],
+          "warnings": []
+        },
+        {
+          "name": "Starter",
+          "originalVersion": "3_28",
+          "nodes": 125,
+          "missing": [],
+          "invalidMasteries": [],
+          "queueCount": 123,
+          "unreachable": [],
+          "warnings": []
+        },
+        {
+          "name": "Mid game",
+          "originalVersion": "3_28",
+          "nodes": 128,
+          "missing": [],
+          "invalidMasteries": [],
+          "queueCount": 126,
+          "unreachable": [],
+          "warnings": []
+        }
+      ]
+    }
+  ],
+  "inactiveOptionalJewelPresets": {
+    "sockets": [
+      6910,
+      46882
+    ],
+    "allocatedInRetainedTargets": false,
+    "supported": false,
+    "effects": "Cluster branches/effects are not modeled; original inactive bindings retained."
+  }
+}

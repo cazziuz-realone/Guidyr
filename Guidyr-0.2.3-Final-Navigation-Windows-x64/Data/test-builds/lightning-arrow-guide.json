@@ -1,0 +1,93 @@
+{
+  "VerifiedTreeVersion": "3_30",
+  "Milestones": [
+    {
+      "Id": "la-early",
+      "MinLevel": 1,
+      "MaxLevel": 11,
+      "TargetStageIndex": 0,
+      "Title": "Before Lightning Arrow",
+      "Origin": 1,
+      "Advice": "Author snapshot Lvl1–12 uses Galvanic Arrow. Supplementary level mapping only; source ascendancy nodes are future targets, not usable before the Labyrinth."
+    },
+    {
+      "Id": "la-act2",
+      "MinLevel": 12,
+      "MaxLevel": 20,
+      "TargetStageIndex": 1,
+      "Title": "Act2 Lightning Arrow target",
+      "Origin": 1,
+      "Advice": "MrRonit Lvl12–21 snapshot; all26 source positions retained and verified on official3_30. SparkleGreenBow starts level18,63% XP, Act2 with only The Great White Beast done. No Lab completed/ascendancy selected is assumed. Keep the reported five-link initially; support upgrades below are conditional recommendations, not gear changes."
+    },
+    {
+      "Id": "la-21",
+      "MinLevel": 21,
+      "MaxLevel": 31,
+      "TargetStageIndex": 2,
+      "Title": "Continue the campaign",
+      "Origin": 1,
+      "Advice": "MrRonit Lvl21–32 target. Elemental Damage with Attacks/Trinity begin at18; Inspiration at31. Supplement: test Elemental Damage with Attacks in place of Added Lightning first; compare damage per attack and actual mana cost. Trinity is conditional on sustained resonance, especially with Storm Cloud lightning weighting. Do not replace a useful support just to increase tooltip attack speed."
+    },
+    {
+      "Id": "la-32",
+      "MinLevel": 32,
+      "MaxLevel": 55,
+      "TargetStageIndex": 3,
+      "Title": "Campaign links and Lab progress",
+      "Origin": 1,
+      "Advice": "MrRonit Lvl32–50 snapshot remains the next supplied target until the level56 respec snapshot (the51–55 mapping is supplementary). Artillery Ballista starts28 after the relevant quest; Focused Ballista/Inspiration start31. GMP starts38; extra projectiles have a damage/mana tradeoff, so do not replace LMP automatically. Normal/Cruel lab timing is your actual quest progress, not your level alone."
+    },
+    {
+      "Id": "la-56",
+      "MinLevel": 56,
+      "MaxLevel": 56,
+      "TargetStageIndex": 4,
+      "Title": "Review the source minor respec",
+      "Origin": 1,
+      "Advice": "MrRonit supplies an explicit Lvl56 Minor Respec snapshot. Use Guidyr respec planning only after manually recording the real current tree. Never refund game nodes automatically. Next snapshot Lvl56–67 is also available; this level-to-snapshot choice is supplementary."
+    },
+    {
+      "Id": "la-late",
+      "MinLevel": 57,
+      "MaxLevel": 67,
+      "TargetStageIndex": 5,
+      "Title": "Finish the campaign",
+      "Origin": 1,
+      "Advice": "MrRonit Lvl56–67 snapshot. Keep life/resistance gear and comfortable mana sustain. Act5/Act10 each apply a −30% resistance penalty. Optional lab/gear upgrades require actual readiness; the guide does not inspect quests or equipment."
+    },
+    {
+      "Id": "la-maps",
+      "MinLevel": 68,
+      "MaxLevel": 100,
+      "TargetStageIndex": 6,
+      "Title": "Campaign target into maps",
+      "Origin": 1,
+      "Advice": "MrRonit final Lvl78 target stays primary. Optional Fubgun Entering maps/Crit swap/Starter/Mid game targets are separately labeled verified3.30 ports; select manually if desired. No automatic Elemental Hit,Tornado Shot,Ice Shot or Warden transition. Advanced cluster/unique-jewel variants were retained only as original reference XML, not fabricated as supported routes."
+    }
+  ],
+  "Advice": [
+    "SOURCE/VERSION: primary MrRonit campaign export0qoBhvxzdzlt actually uses3_26; the linked Fubgun export3-Nb9F8iBHuz uses3_28. These are explicit verified ports to official3_30, not silent relabeling. All7 MrRonit node sets and first4 compatible Fubgun Deadeye sets pass complete connection/mastery validation unchanged. Original exports and node/effect-change audit are preserved offline.",
+    "CURRENT USER REPORT — SparkleGreenBow: Ranger, intended Deadeye, no ascendancy selected; level18,63% through the level; start Act2; only The Great White Beast completed. This is saved in personal notes; percent XP/quest checklists have no dedicated fields. No actual passive allocations are known. Prior level17 life607/mana297/Str108/Dex164/Int72/capped elemental resistances and test553tooltipDPS/14mana/.44s/three arrows/Mirage Archer are historical observations, not current guarantees.",
+    "CURRENT LINKS (user report, not author): Lightning Arrow–Mirage Archer–Added Cold–Added Lightning–Lesser Multiple Projectiles (G-G-G-B-G). Keep the working five-link initially. Gem levels are unknown; the supplement lists level1 minima and optional level-compatible ceilings, not owned levels. Source main at this stage uses LA–Mirage–LMP; the extra funded links are a user-specific supplement.",
+    "SUPPORT ORDER (supplement): at18 compare Elemental Damage with Attacks replacing Added Lightning first. Try Trinity only if all resonance types remain sustained; Storm Cloud can weight lightning heavily, so retain Added Cold/Added Lightning if resonance is unreliable. At31 consider Inspiration for mana-cost management, trading a damage-only support as needed. At38 GMP is an optional LMP replacement for coverage, not mandatory damage-per-attack improvement. Pierce starts4; use if actual pierce/clear coverage is inadequate. Recheck actual hit damage,mana cost and sustain after each single change. No DPS/optimal-link guarantee is calculated.",
+    "MANA (supplement): prioritize useful damage per attack rather than simply faster attacks. The historical14 mana/.44s is about31.8 mana/second before secondary triggers; links can change it. Keep a current mana flask and enough unreserved mana. Current3.30 route includes cost-efficiency/mana-on-hit nodes; Thrill of Battle13935 now says25% increased Cost Efficiency of Attacks and2 mana per enemy hit, not the old15% reduced mana-cost wording. Praxis is level22, so not an immediate level18 swap; weigh its flat total-cost reduction/mana against lost life,resists and damage on your current ring. No Lifetap or Blood Rage is automatically enabled.",
+    "SECONDARY/UTILITY (author): Shrapnel Ballista+Volley+Elemental Damage with Attacks for early bosses; Artillery Ballista later at28, Focused Ballista at31 when acquired. Manaforged Arrows+Frenzy is optional; Frenzy needs16 and Manaforged8. Their triggers are game gem mechanics, not Guidyr automation. Do not add utilities if they break mana sustain or required sockets. Haste starts24 and is not a current level18 recommendation; keep reservation practical. Sniper’s Mark remains a manual boss option. Source movement/auras are gated by current requirement tables.",
+    "GEAR (supplement): keep the reported5L Storm Cloud,6L Tabula,Hyrri’s Bite,Darkness Enthroned with defensive Abyss jewels,movement-speed boots and useful defensive rares. No replacement is automatically an upgrade. Storm Cloud requires9/38Dex; The Tempest32/38Dex; Hyrri’s Bite10; Darkness Enthroned1 (socketed jewel requirements still matter); Prismweave25; Praxis22. Current unique modifier snapshots and source URLs are included separately. The Tempest/rare elemental bows are later comparisons; prioritize actual flat elemental damage,links and comfortable mana over attack speed alone.",
+    "GEAR/DEFENSE (supplement): do not replace Darkness Enthroned/defensive jewels with Prismweave merely because a guide lists it. Compare the belt’s actual50–100% socketed-jewel effect,flat elemental attack damage,life and needed resistances. Abyss jewel affixes determine their actual level requirement. Keep Hyrri’s Bite attributes/flat cold/life-on-hit unless a rare quiver is a meaningful net improvement. Recheck life,the usual75% elemental caps and required attributes on every swap; Act5/10 penalties are −30% each. Tabula’s links remain valuable; no armor/evasion or life is assumed on it.",
+    "ASCENDANCY: source snapshot sequence is Gathering Winds24848 → Far Shot45313 → Endless Munitions26067 → Focal Point5443. Supplementary lab mapping from that sequence: Normal/Cruel/Merciless/Eternal respectively; no separate authored Lab-order text was supplied. First source snapshots already include Gathering Winds even at low levels, so that branch is future-only before your first Lab. All names/effects/IDs shown come from official3_30. Focal Point’s current mark-transfer text specifies3 metres. Do not treat planned Deadeye as already selected.",
+    "RESPEC: actual allocations are unavailable, so no actual refund list is fabricated and target nodes are not marked allocated. Existing Advanced Progression → select actual nodes from the class start → Mark selected allocated records them locally (including connected off-build regular nodes). Record mastery choices separately if needed. Then inspect the existing local respec schedule/preview; it retains shared travel/life/mana nodes and orders refunds so retained nodes stay connected. Chaos/DoT-only off-target nodes are candidates once safe; do not assume every old Toxic Rain target was actually taken. No refund count/currency ownership is assumed.",
+    "BANDIT: the source recommends Alira; this is a recommendation, not a record that your Act2 choice is done. The original old notes mention20% crit multi as well as resists; that is historical wording, not asserted as a current bonus. No bandit,quest,gem or item operation is performed by Guidyr. P is reserved for the game: existing F10 toggle/F11 alignment and manual Hide remain. There is no automatic detection of the passive tree closing,pan/zoom tracking or linked game input in this build.",
+    "CURRENT NAME: the checked3.30 reference calls the old Lesser Multiple Projectiles gem “Multiple Projectiles”; it keeps effect ID SupportLesserMultipleProjectiles and minimum level8. This is not Greater Multiple Projectiles, which starts38. Original source names remain visible alongside the verified current reference name.",
+    "CURRENT UNIQUE REFERENCE (ranges are reference rolls, not your actual item): Storm Cloud9/38Dex, no physical bow damage, lightning1–85, attack-speed roll36–50%. The Tempest32/38Dex adds100% increased lightning damage to similar bow stats, but is drop-disabled/legacy in the checked source; it is not a promised current-league upgrade. Hyrri’s Bite10: Str15–25,Dex35–45,Int15–25,flat cold10–20,AS7–10%,life gained on hit and10%AoE. Darkness Enthroned1 has two Abyss sockets and50–100% increased socketed-jewel effect; jewel affixes can raise required level. Prismweave25: flat fire14–16 to30–32,cold10–12 to24–28,lightning1 to60–68;all-elemental resists6–15%;30% elemental attack damage during a flask effect. Praxis22: implicit mana20–30,additional mana30–60,regen3–6/s,flat total skill cost−8 to−4,8% damage recouped as mana,20–30% mana-cost efficiency on the current variant. Legacy variants may differ. Keep defensive gear unless a comparison establishes a net upgrade.",
+    "REFERENCE LINKS: https://poedb.tw/us/Storm_Cloud ; https://poedb.tw/us/The_Tempest ; https://poedb.tw/us/Hyrris_Bite ; https://poedb.tw/us/Darkness_Enthroned ; https://poedb.tw/us/Prismweave ; https://poedb.tw/us/Praxis . The source first4 Fubgun snapshots are optional reference ports; the stale archive reference points to3_29 data and is not substituted for MrRonit campaign progression.",
+    "OFFICIAL3.30 ASCENDANCY EFFECTS: Gathering Winds24848 grants Tailwind to you/nearby allies and1 Gale Force on skill use,with10% increased Tailwind effect per Gale Force. Far Shot45313 gives projectiles increasing damage with travel,up to30% more hit/ailment damage;projectile barrages have no spread. Endless Munitions26067 gives2 additional projectiles. Focal Point5443 gives75% mark effect,25% less damage from other enemies near the marked enemy,and transfers your mark on death to another enemy within3metres. These are planned target effects,not effects already owned by the unascended character."
+  ],
+  "Limitations": [
+    "Author exports are3_26/3_28 despite their3.30 web-page titles. Current guide targets are explicitly Guidyr-generated3.30 ports with unchanged source node sets and valid current masteries/ordinary edges. Numeric/stat changes are documented. Do not claim the authors published these converted PoBs.",
+    "Only the first4 Fubgun Deadeye targets are converted; advanced cluster,special-jewel,Warden and Tornado Shot variants remain original-reference-only. Elemental Hit and life-draining helpers are disabled in the prepared guide copy; original sources remain unchanged. Endgame gear/sets are optional examples, not automatic upgrades or primary-skill transitions.",
+    "No author per-node order was supplied. Within-stage route order and level/lab mapping are generated or source-derived and labeled. Actual allocations,gem levels,quests,inventory,attributes and real DPS/mana sustain are not read. Record actual nodes manually before using an actual respec schedule.",
+    "Current reference requirement tables do not guarantee earlier class/vendor access for every utility gem. Check quest availability; normal gems can be obtained via trade/drop or Lilly after Fallen from Grace. Vaal/transfigured/exceptional variants are not ordinary vendor rewards. Rare/base item requirements are minima and mods/socketed gems can raise them.",
+    "The existing app has no dedicated character association,XP-percent field or game-tree-open detection. Character/progress context is retained in per-profile notes. The independent F10/F11 controls and manual alignment remain; there is no P-key interception/forwarding and no automatic hide on closing the game tree.",
+    "The first four optional Fubgun targets retain inactive cluster-jewel presets at sockets 6910 and 46882. Neither socket is allocated in those targets; their ordinary routes remain valid. The presets do not establish supported cluster mechanics, and allocating them requires separate verification. The original jewel items and bindings are retained; base-tree-only warnings remain visible."
+  ]
+}

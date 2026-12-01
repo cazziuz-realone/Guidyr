@@ -1,0 +1,9 @@
+{
+  "file": "companion-330-reference.json",
+  "sha256": "64cb1acba77e8de1cd10dcbce3cfc4157f81b62c97ce790a15e4b5b5a117a32e",
+  "commit": "5606cc64fa9f15694e69001a52b90aa968d01a86",
+  "gems": 82,
+  "omissions": [
+    "ManifestDancingDervishes: no standalone gem requirement reference"
+  ]
+}

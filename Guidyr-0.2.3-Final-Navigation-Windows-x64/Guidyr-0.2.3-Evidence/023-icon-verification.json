@@ -1,0 +1,13 @@
+{
+  "sizes": [
+    16,
+    24,
+    32,
+    48,
+    64,
+    128,
+    256
+  ],
+  "allPayloadsMatchApprovedIco": true,
+  "icoSha256": "2fb82bcf43c517ff823e0bdc9ff2cfb59f495881397a214ef86d9aabb2b1eab4"
+}

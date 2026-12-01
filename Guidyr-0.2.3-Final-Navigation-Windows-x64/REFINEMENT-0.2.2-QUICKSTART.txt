@@ -1,0 +1,34 @@
+GUIDYR 0.2.2: NAVIGATION STABILITY AND GUIDE REFINEMENT
+
+Run Guidyr.exe from the complete portable folder. Builds, notes and settings
+remain in Data/UserData. Keep the previous release as your recovery copy.
+
+F9: show/hide the independent build guide.
+F10: show/hide the passive route, retaining compatible alignment and position.
+F11: full alignment. F7 or middle-click: class-start translation recovery.
+No restart is needed after alignment. No point/level/individual-node tracking.
+
+With navigation enabled, LEFT-DRAG the tree normally. Movement below 6 physical
+pixels is treated as a click; crossing the threshold includes the full initial
+displacement. Releasing left stops movement. Showing the route while a button is
+held waits for release and a fresh press. Right-only adjustment still needs its
+separate unlock. Guidyr controls only its own route graphics.
+
+Compatible stage changes preserve visibility, current position/scale, appearance
+and lock. A hidden route stays hidden. Different tree data requires verification.
+
+Settings > Mouse navigation turns following off. F7/manual alignment remains
+available. Native tree boundaries, changed zoom and missed short movement samples
+can cause drift. Recover with middle/F7. Actual gameplay acceptance is yours.
+
+The floating guide shows enabled gems, separate link sets and readable changes.
+Gem Level means the imported target gem level; expand character requirements.
+Name colors use verified gem classification and item rarity. Unknowns are neutral.
+The Notes tab is for author instructions. Manage saved pasted/general/milestone
+notes through main Settings > Manage guide notes. Existing notes remain intact.
+
+If the mouse problem persists, enable main Settings > Record Guidyr diagnostics
+(temporary), reproduce the problem yourself, then turn it off in the same menu.
+Logs: Data/UserData/Diagnostics/navigation-*.jsonl. The mode records only Guidyr's
+own windows, capture, visibility, timers, route counters and process CPU/memory.
+It is off on every launch. It records no game image, game data or raw input trail.

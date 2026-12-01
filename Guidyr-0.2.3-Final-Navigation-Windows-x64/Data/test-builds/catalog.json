@@ -1,0 +1,48 @@
+[
+  {
+    "Id": "18a6af3a-e82d-5730-9696-5ff7e25d8107",
+    "Name": "Hollow Palm Cyclone Slayer \u2014 FastAF",
+    "Author": "FastAF",
+    "SourceUrl": "https://pobb.in/NCgd_ieVLUw7",
+    "XmlFile": "NCgd_ieVLUw7.xml",
+    "Sha256": "e620ee1694427e520b3d6ab0b6c065ada1ae6403a7e2804fb725bc33a32fa984"
+  },
+  {
+    "Id": "661b3f70-35d5-54a3-9f6f-d712a09d97b6",
+    "Name": "Ranger leveling test build",
+    "Author": "",
+    "SourceUrl": "https://pobb.in/EBX5mufug4ut",
+    "XmlFile": "EBX5mufug4ut.xml",
+    "Sha256": "a8923e18f4833d0ce138bf00410b203fc677a42eea79cd472a0dd403fc207c33"
+  },
+  {
+    "Id": "4ae12550-278d-5c1d-8419-25eadefde30a",
+    "Name": "Toxic Rain Pathfinder \u2013 Quill Rain (3.30)",
+    "Author": "Path of Evening",
+    "SourceUrl": "https://pobb.in/gzVTJCkWXFan",
+    "XmlFile": "gzVTJCkWXFan.xml",
+    "Sha256": "7b629e258bce88b19d2fb07499749cd4f81da3f611d4bd0711f73f7b2d8af9bf",
+    "GuideUrl": "https://mobalytics.gg/poe/builds/toxic-rain-pathfinder",
+    "SupplementFile": "toxic-rain-guide.json",
+    "SupplementSha256": "691686525e66a9eb22383249876b7bc08af10939c0179eebda41dd85231783ff",
+    "ReferenceFile": "poe-3_30-reference.json",
+    "ReferenceSha256": "0fbe5dd4e83db433c653085f8e03630d8a30278e3ec0e288843b1c863fe9009c",
+    "GuidedLeveling": true
+  },
+  {
+    "Id": "d0d4cfa7-47ff-5930-a730-4850672193fc",
+    "Name": "Lightning Arrow Deadeye \u2013 Speed Leveling (3.30)",
+    "Author": "MrRonit",
+    "SourceUrl": "https://pobb.in/0qoBhvxzdzlt",
+    "GuideUrl": "https://mobalytics.gg/poe/builds/lightning-arrow-speed-leveller",
+    "XmlFile": "lightning-arrow-verified-330.xml",
+    "Sha256": "0db9cb60c7e3f650683b4854952a88f300d4d729d9534105b40b029ab8420e8d",
+    "OriginalXmlFile": "0qoBhvxzdzlt.xml",
+    "OriginalSha256": "b6d19c8d208010d00b14d22e6cd5c6037e127e0df7673dfcdbf1acc38824d148",
+    "SupplementFile": "lightning-arrow-guide.json",
+    "SupplementSha256": "50d4291615de806044a7876de6333756d63455a085e100d2de4de58e18f5e779",
+    "ReferenceFile": "lightning-arrow-330-reference.json",
+    "ReferenceSha256": "43195d54178df7373056f4348d983f64abb4a7119130d694e63938a5f4e14569",
+    "GuidedLeveling": false
+  }
+]

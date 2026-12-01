@@ -1,0 +1,13 @@
+PASS wpf/shell-load-without-show
+PASS wpf/software-tree-render
+PASS wpf/overlay-defaults-without-hwnd
+PASS wpf/compact-defaults-without-show
+023 recorded bounds: 288 physical landmark comparisons; max error 0.317915px. No universal multiplier. These are owned-window checks, not native PoE displacement measurements.
+PASS 023/recorded-canvas-rebases-landmarks-exact-at-current-display-dpi
+023 offscreen route retains requested/native visibility; reverse update recovers; explicit hide stops polling/render/position; normal show recovers accepted transform.
+PASS 023/offscreen-keeps-request-and-recovers-without-obscure-controls
+023 event sequence: diagnostics-started, sample, visibility-requested, visibility-changed, gesture-started, drag-threshold-crossed, gesture-ended, canvas-rebased, route-viewport, visibility-requested, visibility-changed
+PASS 023/event-diagnostics-reasons-invariants-no-raw-input-history
+023 normal guide bindings: compact requirements, optional technical details, complete pinned names, min-width/max-scale layout.
+PASS 023/compact-requirements-and-complete-note-colors-render-at-max-scale
+8/8 WPF checks passed. Native checks used Guidyr-owned simulated targets. MUP modes take no desktop captures.
